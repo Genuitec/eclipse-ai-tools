@@ -18,7 +18,7 @@ their projects are imported correctly when you open or switch to a worktree.
 
 ## Install
 
-{/* TODO: Confirm how early access is distributed (Eclipse Marketplace listing or an update-site URL) and update these steps. The EULA allows Eclipse Marketplace or Genuitec directly. */}
+{/* TODO: Confirm how 1.0.0 is distributed (Eclipse Marketplace listing or an update-site URL) and update these steps. The EULA allows Eclipse Marketplace or Genuitec directly. */}
 
 1. Open **Help > Eclipse Marketplace**.
 2. Search for **Worktrees for Eclipse** and click **Install**.

@@ -1,12 +1,12 @@
 # Changelog
 
-## 1.0 Early Access 1
+## 1.0.0
 
 *Not yet released*
 
-{/* TODO: Set the release date and confirm the version name (the feature is labelled "1.0 (Early Access)", bundles are 0.99.0). */}
+{/* TODO: Set the release date. */}
 
-First early-access release.
+First release.
 
 - **Worktrees in Git Repositories:** a Worktrees node under each repository,
   with EGit's own commands (Switch To, Commit, Stashes, Push, Fetch, Pull,
