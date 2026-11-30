@@ -529,3 +529,27 @@
  .new-thing {
   color: aqua;
  }
+/* "Coming Soon" rubber stamp beside a product page title (Worktrees for
+   Eclipse until its release on Dec 2, 2026). */
+.coming-soon-stamp {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 0.35rem 0.9rem;
+  border: 3px solid currentColor;
+  border-radius: 6px;
+  color: #c62828;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transform: rotate(-4deg);
+  transform-origin: left center;
+  opacity: 0.9;
+  user-select: none;
+}
+
+[data-theme='dark'] .coming-soon-stamp {
+  color: #ff6b6b;
+}
