@@ -44,7 +44,7 @@ Then open the **Git Repositories** view (**Window > Show View > Other > Git >
 Git Repositories**) and expand a repository's **Worktrees** node. See
 [New Worktree](./new-worktree.md) to create your first one.
 
-<img src={require('@site/static/img/worktrees/first-worktrees-node.png').default} alt={"Worktrees node under a repository with only its main worktree and the \"New Worktree...\" hint row"} width="233" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/first-worktrees-node.png').default} alt={"Worktrees node under a repository with only its main worktree and the hint \"No other worktrees yet. New Worktree…\""} width="233" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Updating
 
