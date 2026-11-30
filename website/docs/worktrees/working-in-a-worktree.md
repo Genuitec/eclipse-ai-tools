@@ -1,7 +1,9 @@
-# Open and Switch
+# Working in a Worktree
 
-There are two ways to work in a worktree. Both are on a worktree's context
-menu, and double-click or Enter can do either.
+A worktree is just a folder until Eclipse has its projects. There are two
+ways to start working in one: bring its projects into this window, or open it
+in a window of its own. Both are on a worktree's context menu, and
+double-click or Enter can do either.
 
 | | Switch to Worktree | Open in New Window |
 |---|---|---|

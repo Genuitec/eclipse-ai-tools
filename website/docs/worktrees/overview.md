@@ -66,7 +66,7 @@ without opening it first.
 
 {/* TODO: Screenshot of a worktree row's context menu with Switch to Worktree and Open in New Window at the top. Suggested filename: static/img/worktrees/open-actions-menu.png. */}
 
-[Open and switch worktrees](./open-and-switch.md)
+[Work in a worktree](./working-in-a-worktree.md)
 
 ## Always know where you are
 
