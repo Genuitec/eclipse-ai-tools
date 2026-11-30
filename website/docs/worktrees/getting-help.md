@@ -2,8 +2,6 @@
 
 Ask questions, report bugs, and suggest features on the
 [Community Forum](https://github.com/Genuitec/eclipse-ai-tools/discussions).
-Early-access feedback goes in
-[Worktrees for Eclipse Early Access](https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/worktrees-early-access).
 
 ## Reporting a problem
 

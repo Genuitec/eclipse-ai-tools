@@ -25,16 +25,7 @@ already use, and always see which worktree a window is on.
 
 {/* TODO: Screenshot of Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window (this page's hero image). Suggested filename: static/img/worktrees/overview-hero.png. */}
 
-:::info 1.0 Early Access
-Worktrees for Eclipse is in early access. Updates arrive through
-**Help > Check for Updates**.
-
-Share your feedback in
-[Worktrees for Eclipse Early Access](https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/worktrees-early-access).
-Your feedback helps shape the production release.
-:::
-
-{/* TODO: Confirm early-access pricing and expiry before publication, and say so here as the ChangeReview overview does. */}
+{/* TODO: Confirm 1.0.0 pricing and licensing before publication, and say so here. */}
 
 [Install Worktrees for Eclipse](./installation.md)
 
@@ -66,7 +57,7 @@ technical note [EGit and Worktrees](./egit-and-worktrees.md).
 ## Two ways to work in a worktree
 
 - **Switch to Worktree** moves this window's projects into the worktree, in
-  place. Your editors for each worktree come back when you return.
+  place. Eclipse restores your editors for each worktree when you return.
 - **Open in New Window** opens the worktree in a second Eclipse window, with
   its own workspace, so you can work on both at once.
 

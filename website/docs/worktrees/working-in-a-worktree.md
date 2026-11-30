@@ -30,7 +30,7 @@ folder. Projects from other repositories stay where they are.
 - **During:** the progress names each step, and you can cancel until projects
   start being removed. If a switch fails partway, you can return to where you
   were.
-- **After:** the editors you had open in that worktree come back, along with
+- **After:** Eclipse restores the editors you had open in that worktree, and
   your selection. Breakpoints and working sets are kept. The window title,
   status bar, and [color](./worktree-colors.md) change, and a notification says
   which worktree you're on.

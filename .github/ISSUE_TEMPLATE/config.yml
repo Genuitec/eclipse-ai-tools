@@ -9,9 +9,6 @@ contact_links:
   - name: ChangeReview early-access feedback
     url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/changereview-early-access
     about: Feedback and questions on ChangeReview's early-access releases.
-  - name: Worktrees for Eclipse early-access feedback
-    url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/worktrees-early-access
-    about: Feedback and questions on Worktrees for Eclipse's early-access releases.
   - name: Documentation
     url: https://genuitec.github.io/eclipse-ai-tools/
     about: Inline Diff, ChangeReview, and Worktrees for Eclipse documentation.

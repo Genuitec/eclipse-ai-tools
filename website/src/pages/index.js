@@ -26,7 +26,7 @@ const PRODUCTS = [
   },
   {
     name: 'Worktrees for Eclipse',
-    badge: 'Early Access',
+    badge: 'New',
     icon: 'img/worktrees.svg',
     blurb:
       'Git worktrees in Eclipse: work on several branches at once, each in ' +
