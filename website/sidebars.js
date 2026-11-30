@@ -43,7 +43,7 @@ const sidebars = {
     { type: 'doc', label: 'New Worktree', id: 'worktrees/new-worktree' },
     { type: 'doc', label: 'Open and Switch', id: 'worktrees/open-and-switch' },
     { type: 'doc', label: 'Worktree Colors', id: 'worktrees/worktree-colors' },
-    { type: 'doc', label: 'EGit and Worktrees', id: 'worktrees/egit-and-worktrees' },
+    { type: 'doc', label: 'Safe with EGit', id: 'worktrees/safe-with-egit' },
     header('Resources'),
     { type: 'doc', label: 'Getting Help', id: 'worktrees/getting-help' },
     { type: 'doc', label: 'Changelog', id: 'worktrees/changelog' },
