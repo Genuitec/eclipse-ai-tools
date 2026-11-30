@@ -4,7 +4,7 @@ Worktrees live in EGit's **Git Repositories** view, next to the branches,
 tags, and working tree you already use. Each repository has a **Worktrees**
 node, open by default when the repository has linked worktrees.
 
-{/* TODO: Screenshot of a Worktrees node with the main worktree, a bold worktree with the check, one with ">" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one. Suggested filename: static/img/worktrees/worktree-rows.png. */}
+![Worktrees node with the main worktree, a bold worktree with the check, one with ">" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one](/img/worktrees/worktree-rows.png)
 
 ## Reading a worktree row
 
@@ -47,7 +47,7 @@ worktree: **Switch To**, **Commit…**, **Stashes**, **Push**, **Fetch**,
 EGit's dialogs, results, and saved logins. On the main worktree's row they do
 exactly what the repository node does.
 
-{/* TODO: Screenshot of a linked worktree row's full context menu, with EGit's commands (Switch To, Commit, Pull, Merge) and the worktree actions. Suggested filename: static/img/worktrees/worktree-row-menu.png. */}
+![Linked worktree row's full context menu, with EGit's commands (Switch To, Commit, Pull, Merge) and the worktree actions](/img/worktrees/worktree-row-menu.png)
 
 - **Projects** works for the worktree open in this window.
 - If your EGit version is newer than this release supports, commands that
@@ -77,11 +77,11 @@ views at that worktree, as selecting a repository does.
 You can't remove, move, or lock the main worktree, and you can't remove a
 worktree that's open in this window or another one.
 
-{/* TODO: Screenshot of the Remove Worktree dialog listing what would be lost (uncommitted changes, untracked files, unpushed commits), with Also delete branch and Also delete its workspace folder. Suggested filename: static/img/worktrees/remove-dialog.png. */}
+![Remove Worktree dialog listing what would be lost (uncommitted changes, untracked files, unpushed commits), with Also delete branch and Also delete its workspace folder](/img/worktrees/remove-dialog.png)
 
-{/* TODO: Screenshot of the Clean Up Merged Worktrees dialog with two worktrees ticked, others greyed with their reason, and the Remove 2 button. Suggested filename: static/img/worktrees/clean-up-merged.png. */}
+![Clean Up Merged Worktrees dialog with two worktrees ticked, others greyed with their reason, and the Remove 2 button](/img/worktrees/clean-up-merged.png)
 
-{/* TODO: Screenshot of the Compare editor opened by Compare with Main Worktree, titled "branch compared with main", in Inline Diff's inline view. Suggested filename: static/img/worktrees/compare-with-main.png. */}
+![Compare editor opened by Compare with Main Worktree, titled "branch compared with main", in Inline Diff's inline view](/img/worktrees/compare-with-main.png)
 
 ## Missing worktrees
 
@@ -90,7 +90,7 @@ connected, reads **missing**: `wt-x [feature-x] missing`. Use **Prune…** to
 clear missing worktrees from git's list. A locked worktree stays (git won't
 prune it) and returns to normal when its folder comes back.
 
-{/* TODO: Screenshot of a missing worktree row (dimmed, "missing"), a locked missing one, and the Prune Worktrees confirmation. Suggested filename: static/img/worktrees/missing-and-prune.png. */}
+![Missing worktree row (dimmed, "missing"), a locked missing one, and the Prune Worktrees confirmation](/img/worktrees/missing-and-prune.png)
 
 If a worktree whose projects are open in Eclipse is removed outside Eclipse, a
 notification offers to remove those projects from the workspace. Nothing is

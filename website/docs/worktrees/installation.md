@@ -31,19 +31,19 @@ After restarting, open **Window > Preferences > Worktrees for Eclipse** (on
 macOS, **Eclipse > Settings > Worktrees for Eclipse**). Its **Status** line shows
 the git that Worktrees for Eclipse found:
 
-{/* TODO: Screenshot of the Worktrees for Eclipse preference page with "Git: 2.x at …" and the settings links. Suggested filename: static/img/worktrees/worktrees-prefs-hub.png. */}
+![Worktrees for Eclipse preference page with "Git: 2.x at …" and the settings links](/img/worktrees/worktrees-prefs-hub.png)
 
 If it says git wasn't found or is too old, install git (on Windows,
 [Git for Windows](https://git-scm.com/download/win)), or set its path on
 **Version Control (Team) > Git > Worktrees > Git Command Line**.
 
-{/* TODO: Screenshot of the Git Command Line preference page showing "Using git 2.x at ...", the path field, and Browse. Suggested filename: static/img/worktrees/git-command-line-prefs.png. */}
+![Git Command Line preference page showing "Using git 2.x at ...", the path field, and Browse](/img/worktrees/git-command-line-prefs.png)
 
 Then open the **Git Repositories** view (**Window > Show View > Other > Git >
 Git Repositories**) and expand a repository's **Worktrees** node. See
 [New Worktree](./new-worktree.md) to create your first one.
 
-{/* TODO: Screenshot of a Worktrees node under a repository with only its main worktree and the "New Worktree..." hint row. Suggested filename: static/img/worktrees/first-worktrees-node.png. */}
+![Worktrees node under a repository with only its main worktree and the "New Worktree..." hint row](/img/worktrees/first-worktrees-node.png)
 
 ## Updating
 
