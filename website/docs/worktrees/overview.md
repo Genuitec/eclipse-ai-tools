@@ -12,8 +12,6 @@ import WorktreesIcon from '@site/static/img/worktrees.svg';
   <h1 style={{margin: 0}}>Worktrees for Eclipse</h1>
 </div>
 
-{/* TODO: Replace static/img/worktrees.svg with the final product icon. */}
-
 You're halfway through a feature and a production bug comes in. Normally you
 stash, switch branch, rebuild, and later try to remember what you had open.
 With a git worktree, the fix gets its own folder on its own branch. Your
