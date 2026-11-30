@@ -2,9 +2,7 @@
 
 ## 1.0.0
 
-*Not yet released*
-
-{/* TODO: Set the release date. */}
+*Dec 2, 2026*
 
 First release.
 
