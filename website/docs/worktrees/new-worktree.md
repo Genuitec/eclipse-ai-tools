@@ -37,7 +37,7 @@ picked:
 {/* TODO: Screenshot of the New Worktree dialog with a branch that's already checked out elsewhere, showing the inline error and the link to that worktree. Suggested filename: static/img/worktrees/branch-already-checked-out.png. */}
 
 Click **Create and Open** to create the worktree and open it right away (see
-[Open and switch](./open-and-switch.md)), or **Create** to only create it. The
+[Working in a worktree](./working-in-a-worktree.md)), or **Create** to only create it. The
 new worktree is selected under the repository's Worktrees node.
 
 ## Copy local files

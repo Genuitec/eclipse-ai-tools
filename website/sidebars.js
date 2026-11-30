@@ -41,7 +41,7 @@ const sidebars = {
     header('Features'),
     { type: 'doc', label: 'Worktrees in Git Repositories', id: 'worktrees/git-repositories' },
     { type: 'doc', label: 'New Worktree', id: 'worktrees/new-worktree' },
-    { type: 'doc', label: 'Open and Switch', id: 'worktrees/open-and-switch' },
+    { type: 'doc', label: 'Working in a Worktree', id: 'worktrees/working-in-a-worktree' },
     { type: 'doc', label: 'Worktree Colors', id: 'worktrees/worktree-colors' },
     { type: 'doc', label: 'Safe with EGit', id: 'worktrees/safe-with-egit' },
     header('Resources'),
