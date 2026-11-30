@@ -23,8 +23,8 @@ First early-access release.
   windows never look alike.
 - **Remove, Move, Lock, Prune, and Clean Up Merged Worktrees.**
 - **Compare with Main Worktree**, inline with Inline Diff installed.
-- **Safe with EGit:** EGit's Delete Branch, Switch To, Rename Branch, Delete
-  Repository, and Collect Garbage refuse what would break another worktree.
+- **Worktree-aware EGit commands:** EGit's branch and repository commands
+  respect every worktree of a repository, as git does.
 - Maven (m2e) and Gradle (Buildship) projects are imported when you switch or
   open a worktree.
 
