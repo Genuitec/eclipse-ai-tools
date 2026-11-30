@@ -98,4 +98,6 @@ pick **Ask**, **Switch to Worktree**, or **Open in New Window** under
 
 {/* TODO: Screenshot of the status bar item's tooltip listing "Worktrees in this window:" with each repository and its worktree. Suggested filename: static/img/worktrees/status-bar-tooltip.png. */}
 
+![Screenshot needed: the status bar item's tooltip listing "Worktrees in this window:" with each repository and its worktree](/img/worktrees/todo/status-bar-tooltip.svg)
+
 - **Worktree colors:** see [Worktree Colors](./worktree-colors.md).

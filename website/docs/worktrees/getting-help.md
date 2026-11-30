@@ -23,6 +23,8 @@ Find version information under **Help > About Eclipse IDE** and
 
 {/* TODO: Screenshot of the Installation Details dialog with Worktrees for Eclipse and EGit listed with their versions. Suggested filename: static/img/worktrees/installation-details.png. */}
 
+![Screenshot needed: the Installation Details dialog with Worktrees for Eclipse and EGit listed with their versions](/img/worktrees/todo/installation-details.svg)
+
 Check the [Changelog](./changelog.md) for fixes in newer releases, and
 the technical note [EGit and Worktrees](./egit-and-worktrees.md) for known
 limitations.

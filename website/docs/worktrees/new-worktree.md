@@ -17,6 +17,8 @@ picked:
 
 {/* TODO: Screenshot of a branch's context menu in Git Repositories with Worktrees > New Worktree. Suggested filename: static/img/worktrees/new-worktree-from-branch.png. */}
 
+![Screenshot needed: a branch's context menu in Git Repositories with Worktrees > New Worktree](/img/worktrees/todo/new-worktree-from-branch.svg)
+
 <img src={require('@site/static/img/worktrees/new-worktree.png').default} alt={"New Worktree dialog creating hotfix/142 from release/4.2, with the location, the Copy local files checkbox, and Create and Open"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Fill it in

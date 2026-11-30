@@ -21,6 +21,8 @@ normal look.
 
 {/* TODO: Screenshot of the Windows taskbar with two Eclipse buttons, one with a colored dot, and the macOS Dock with the worktree's name as the badge. Suggested filename: static/img/worktrees/color-taskbar-dock.png. */}
 
+![Screenshot needed: the Windows taskbar with two Eclipse buttons, one with a colored dot, and the macOS Dock with the worktree's name as the badge](/img/worktrees/todo/color-taskbar-dock.svg)
+
 <img src={require('@site/static/img/worktrees/color-title-bar.png').default} alt={"Windows 11 Eclipse window with its title bar colored"} width="720" style={{maxWidth: '100%', height: 'auto'}} />
 
 Editors, views, toolbars, syntax colors, and your theme are never recolored.

@@ -55,6 +55,8 @@ Worktrees for Eclipse brings the same rules to EGit's commands:
 
 {/* TODO: Screenshot of EGit's Delete Branch refusing a branch that another worktree has checked out, naming that worktree. Suggested filename: static/img/worktrees/refused-delete-branch.png. */}
 
+![Screenshot needed: EGit's Delete Branch refusing a branch that another worktree has checked out, naming that worktree](/img/worktrees/todo/refused-delete-branch.svg)
+
 ## When EGit is updated
 
 Worktrees for Eclipse is tested with each EGit release it supports. If you
