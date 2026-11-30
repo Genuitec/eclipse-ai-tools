@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="188" viewBox="0 0 720 188">
+  <title>Screenshot needed: no-git</title>
+  <style>.t{font:600 20px 'Segoe UI',Arial,sans-serif;fill:#f0b429}.d{font:17px 'Segoe UI',Arial,sans-serif;fill:#d8d8d8}.f{font:14px Consolas,monospace;fill:#9a9a9a}</style>
+  <rect x="2" y="2" width="716" height="184" rx="10" fill="#1f1f1f" stroke="#f0b429" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="32" y="50" class="t">Screenshot needed</text>
+  <text x="32" y="88" class="d">The Worktrees node&#x27;s hint row &quot;Git command line not found.</text><text x="32" y="114" class="d">Worktrees are read-only.&quot; with Install Git and Set Path on its</text><text x="32" y="140" class="d">context menu</text>
+  <text x="32" y="164" class="f">static/img/worktrees/no-git.png</text>
+</svg>

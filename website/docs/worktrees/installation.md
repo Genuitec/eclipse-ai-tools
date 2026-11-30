@@ -27,6 +27,8 @@ their projects are imported correctly when you open or switch to a worktree.
 
 {/* TODO: Screenshot of Eclipse Marketplace search results for Worktrees for Eclipse, with the product name, icon, and Install button visible. Suggested filename: static/img/worktrees/marketplace-install.png. */}
 
+![Screenshot needed: Eclipse Marketplace search results for Worktrees for Eclipse, with the product name, icon, and Install button visible](/img/worktrees/todo/marketplace-install.svg)
+
 After restarting, open **Window > Preferences > Worktrees for Eclipse** (on
 macOS, **Eclipse > Settings > Worktrees for Eclipse**). Its **Status** line shows
 the git that Worktrees for Eclipse found:

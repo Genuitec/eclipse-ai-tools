@@ -32,6 +32,8 @@ commit, and its state.
 
 {/* TODO: Screenshot of a worktree row's tooltip showing its path, uncommitted changes, and last commit. Suggested filename: static/img/worktrees/worktree-tooltip.png. */}
 
+![Screenshot needed: a worktree row's tooltip showing its path, uncommitted changes, and last commit](/img/worktrees/todo/worktree-tooltip.svg)
+
 ## New worktrees
 
 Choose **New Worktree…** from the Worktrees node, a repository, a worktree, or
@@ -164,3 +166,5 @@ If git is missing or older than 2.36, the Worktrees node says so, and offers
 or change them.
 
 {/* TODO: Screenshot of the Worktrees node's hint row "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu. Suggested filename: static/img/worktrees/no-git.png. */}
+
+![Screenshot needed: the Worktrees node's hint row "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu](/img/worktrees/todo/no-git.svg)

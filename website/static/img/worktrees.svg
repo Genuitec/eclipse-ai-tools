@@ -2,13 +2,10 @@
   <title>Worktrees for Eclipse</title>
   <!-- Frame, as the ChangeReview icon -->
   <rect x="5" y="5" width="246" height="246" rx="25.5" fill="none" stroke="#444444" stroke-width="5"/>
-  <!-- The plug-in's worktree icon (two-tone fork with triangle tips, 2026-11-30), drawn large:
-       a grey stem splitting into a teal and an orange arm -->
-  <g stroke-linecap="round" stroke-width="20">
-    <line x1="40" y1="128" x2="112" y2="128" stroke="#808080"/>
-    <line x1="112" y1="128" x2="164" y2="76" stroke="#1c9c80"/>
-    <line x1="112" y1="128" x2="164" y2="180" stroke="#e8591a"/>
+  <!-- The plug-in's worktree icon (2026-11-30), drawn large: a blue line splitting into two arrows
+       with open heads; its 16-pixel drawing scaled 12.5 times -->
+  <g transform="translate(38 28) scale(12.5)" fill="none" stroke="#3d8eea" stroke-width="1.4"
+     stroke-linecap="round" stroke-linejoin="miter">
+    <path d="M1.2 8h5.8M7 8L13.3 1.7M7 8L13.3 14.3M9.6 1.7h3.7v3.7M9.6 14.3h3.7v-3.7"/>
   </g>
-  <polygon points="216,36 216,116 136,36" fill="#1c9c80" stroke="#1c9c80" stroke-width="8" stroke-linejoin="round"/>
-  <polygon points="216,220 216,140 136,220" fill="#e8591a" stroke="#e8591a" stroke-width="8" stroke-linejoin="round"/>
 </svg>
