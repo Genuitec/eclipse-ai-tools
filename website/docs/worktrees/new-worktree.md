@@ -79,5 +79,5 @@ the worktree's name, for example `../{repo}.worktrees/{name}`.
 
 Creating a worktree runs the git command line. If the repository uses Git LFS
 or is a partial clone, git may need to download files and sign in to your
-remote. It doesn't use EGit's saved logins: set up a git credential helper
+remote. It doesn't use the logins Eclipse saved for your remote: set up a git credential helper
 (Git Credential Manager comes with Git for Windows).

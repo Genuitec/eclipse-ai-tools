@@ -39,7 +39,7 @@ Projects in a switched-to worktree are marked with the worktree's name in
 Package Explorer and Project Explorer, for example `‹hotfix-142›`. Turn this
 off under **General > Appearance > Label Decorations**.
 
-<img src={require('@site/static/img/worktrees/project-decorator.png').default} alt={"Package Explorer showing a project with the hotfix-142 worktree marker beside EGit's decoration"} width="727" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/project-decorator.png').default} alt={"Package Explorer showing a project with the hotfix-142 worktree marker beside its Git decoration"} width="727" style={{maxWidth: '100%', height: 'auto'}} />
 
 Maven projects are imported with m2e and Gradle projects with Buildship.
 

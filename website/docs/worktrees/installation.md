@@ -6,8 +6,9 @@ Install Worktrees for Eclipse, then restart Eclipse.
 
 - Eclipse 2025-03 (4.35) or later, or an Eclipse-based product built on it,
   running on Java 17 or later.
-- **EGit 7.2 or later** (Eclipse's Git integration). It's included in most
-  Eclipse packages; if it's missing, it's installed with Worktrees for Eclipse.
+- Eclipse's Git support (the Git perspective), version 7.2 or later. It's
+  included in most Eclipse packages; if it's missing, it's installed with
+  Worktrees for Eclipse.
 - **Git 2.36 or later** (the git command line). Worktrees for Eclipse finds it
   on your `PATH` or in the usual install locations. Without it, worktrees are
   read-only: you can see them but not create or change them.

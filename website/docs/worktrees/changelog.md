@@ -8,9 +8,9 @@
 
 First release.
 
-- **Worktrees in Git Repositories:** a Worktrees node under each repository,
-  with EGit's own commands (Switch To, Commit, Stashes, Push, Fetch, Pull,
-  Merge, Rebase, Reset, and more) on each worktree.
+- **Worktrees in Git Repositories:** a Worktrees node under each repository.
+  Commit, pull, push, merge, rebase, stash, or switch branch right from a
+  worktree's row.
 - **New Worktree:** from a branch, tag, commit, or remote branch, with local
   files copied from `.worktreeinclude`.
 - **Switch to Worktree:** move this window's projects into a worktree, with
@@ -23,8 +23,9 @@ First release.
   windows never look alike.
 - **Remove, Move, Lock, Prune, and Clean Up Merged Worktrees.**
 - **Compare with Main Worktree**, inline with Inline Diff installed.
-- **Worktree-aware EGit commands:** EGit's branch and repository commands
-  respect every worktree of a repository, as git does.
+- **Safe branch operations:** switching to, deleting, or renaming a branch
+  that another worktree has checked out is refused, as git does, and tells you
+  which worktree has it.
 - Maven (m2e) and Gradle (Buildship) projects are imported when you switch or
   open a worktree.
 
