@@ -1,7 +1,8 @@
 # Worktrees in Git Repositories
 
-Worktrees live in EGit's **Git Repositories** view. Each repository has a
-**Worktrees** node, open by default when the repository has linked worktrees.
+Worktrees live in EGit's **Git Repositories** view, next to the branches,
+tags, and working tree you already use. Each repository has a **Worktrees**
+node, open by default when the repository has linked worktrees.
 
 {/* TODO: Screenshot of a Worktrees node with the main worktree, a bold worktree with the check, one with ">" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one. Suggested filename: static/img/worktrees/worktree-rows.png. */}
 
@@ -51,7 +52,7 @@ exactly what the repository node does.
 - **Projects** works for the worktree open in this window.
 - If your EGit version is newer than this release supports, commands that
   depend on it are disabled and their tooltip says why. See
-  [Safe with EGit](./safe-with-egit.md).
+  [EGit and Worktrees](./egit-and-worktrees.md).
 - If the worktree is open in another Eclipse window, commands that change its
   files ask first.
 - Worktrees for Eclipse never force-pushes.

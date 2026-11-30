@@ -46,12 +46,18 @@ worktree is immediately visible from the others, with no push or fetch. The
 first one, where you cloned the repository, is the **main worktree**; the
 others are **linked worktrees**.
 
-## Worktrees in Git Repositories
+## Built into the Git views you know
 
-Every repository in EGit's Git Repositories view gets a **Worktrees** node.
-Create a worktree from any branch, tag, or commit, and use EGit's own
-commands (Commit, Pull, Merge, Rebase, Switch To, and more) on each worktree
-without opening it first.
+Worktrees for Eclipse integrates worktrees directly into Eclipse's Git
+integration, EGit. Every repository in the Git Repositories view gets a
+**Worktrees** node. Create a worktree from any branch, tag, or commit, and use
+EGit's own commands (Commit, Pull, Merge, Rebase, Switch To, and more) on each
+worktree without opening it first. Git Staging and History follow the
+worktree you select.
+
+EGit doesn't yet fully support worktrees on its own. Worktrees for Eclipse
+supplements it, so EGit's commands handle worktrees the way git does. See the
+technical note [EGit and Worktrees](./egit-and-worktrees.md).
 
 {/* TODO: Screenshot of Git Repositories with a repository's Worktrees node expanded, showing the main worktree, two linked worktrees (one bold with the check), and the row's context menu. Suggested filename: static/img/worktrees/worktrees-node.png. */}
 
@@ -76,14 +82,6 @@ worktree each window is on, so several Eclipse windows never look alike.
 {/* TODO: Screenshot of two Eclipse windows side by side, one on the main worktree and one tinted for a linked worktree. Suggested filename: static/img/worktrees/overview-two-windows.png. */}
 
 [Worktree colors](./worktree-colors.md)
-
-## Safe with EGit
-
-Git refuses some operations that would break another worktree, such as
-deleting a branch that a worktree has checked out. With Worktrees for Eclipse
-installed, EGit's own commands refuse them too.
-
-[Safe with EGit](./safe-with-egit.md)
 
 ## Worktrees and coding agents
 
