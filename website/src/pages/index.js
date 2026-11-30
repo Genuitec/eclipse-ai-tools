@@ -24,6 +24,16 @@ const PRODUCTS = [
     docs: '/changereview/',
     install: '/changereview/installation',
   },
+  {
+    name: 'Worktrees for Eclipse',
+    badge: 'Early Access',
+    icon: 'img/worktrees.svg',
+    blurb:
+      'Git worktrees in Eclipse: work on several branches at once, each in ' +
+      'its own folder, and always know which one a window is on.',
+    docs: '/worktrees/',
+    install: '/worktrees/installation',
+  },
 ];
 
 function ProductCard({product}) {
@@ -50,7 +60,7 @@ export default function Home() {
   return (
     <Layout
       title="Eclipse AI Tools"
-      description="Documentation and community for Inline Diff for Eclipse and ChangeReview.">
+      description="Documentation and community for Inline Diff for Eclipse, ChangeReview, and Worktrees for Eclipse.">
       <main className="container">
         <header className={styles.heroBanner}>
           <h1>Eclipse AI Tools by Genuitec</h1>

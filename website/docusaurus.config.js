@@ -8,7 +8,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Genuitec Eclipse AI Tools',
-  tagline: 'Documentation for Inline Diff for Eclipse and ChangeReview',
+  tagline: 'Documentation for Inline Diff for Eclipse, ChangeReview, and Worktrees for Eclipse',
   //favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
@@ -44,7 +44,7 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // Product sections live at /inline-diff/ and /changereview/.
+          // Product sections live at /inline-diff/, /changereview/ and /worktrees/.
           routeBasePath: '/',
           editUrl: 'https://github.com/Genuitec/eclipse-ai-tools/edit/main/website/',
         },
@@ -76,6 +76,12 @@ const config = {
             type: 'docSidebar',
             sidebarId: 'changeReviewSidebar',
             label: 'ChangeReview',
+            position: 'left',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'worktreesSidebar',
+            label: 'Worktrees',
             position: 'left',
           },
           {

@@ -7,6 +7,7 @@ body:
       options:
         - Inline Diff for Eclipse
         - ChangeReview
+        - Worktrees for Eclipse
         - Not sure
     validations:
       required: true
@@ -21,5 +22,5 @@ body:
     id: versions
     attributes:
       label: Versions
-      description: Eclipse, Inline Diff, and ChangeReview versions, and your operating system.
+      description: Eclipse and plug-in versions, and your operating system. For Worktrees for Eclipse, also EGit and git.
       placeholder: "Eclipse 2025-09, Inline Diff 1.0.0, ChangeReview 1.0 EA-2, Windows 11"

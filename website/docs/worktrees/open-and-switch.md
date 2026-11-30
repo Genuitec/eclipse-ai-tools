@@ -1,0 +1,83 @@
+# Open and Switch
+
+There are two ways to work in a worktree. Both are on a worktree's context
+menu, and double-click or Enter can do either.
+
+| | Switch to Worktree | Open in New Window |
+|---|---|---|
+| Where | This window | A second Eclipse window |
+| Workspace | The same one | Its own, created the first time |
+| Projects from other repositories | Stay, so dependencies on them keep working | Not imported |
+| Best for | Getting interrupted, short reviews | Two lines of work side by side, such as a release branch and main |
+
+## Switch to Worktree
+
+**Switch to Worktree** moves this window's projects for that repository into
+the worktree: each project is removed and imported again from the worktree's
+folder. Projects from other repositories stay where they are.
+
+{/* TODO: Screenshot or short GIF of Switch to Worktree: the progress, then the status bar chip and title changing. Suggested filename: switch-to-worktree.png. */}
+
+- **Before:** you're asked only about real blockers: editors with unsaved
+  changes (**Save All**, **Discard**, or **Cancel**) and launches still running
+  from those projects. Uncommitted changes aren't a blocker; they stay in the
+  worktree you're leaving.
+- **During:** the progress names each step, and you can cancel until projects
+  start being removed. If a switch fails partway, you can return to where you
+  were.
+- **After:** the editors you had open in that worktree come back, along with
+  your selection. Breakpoints and working sets are kept. The window title,
+  status bar, and [color](./worktree-colors.md) change, and a notification says
+  which worktree you're on.
+
+Projects in a switched-to worktree are marked with the worktree's name in
+Package Explorer and Project Explorer, for example `‹hotfix-142›`. Turn this
+off under **General > Appearance > Label Decorations**.
+
+Maven projects are imported with m2e and Gradle projects with Buildship.
+
+## Open in New Window
+
+**Open in New Window** starts a second Eclipse window on the worktree, with its
+own workspace in `<your workspace>.worktrees/<repository>-<worktree>`. Starting
+it takes 10 to 20 seconds; a notification tells you it's on its way.
+
+The first time, you choose what to copy from this window into the new
+workspace: **Preferences**, **Working sets**, and **Workbench layout**. Later
+opens reuse that workspace as you left it.
+
+{/* TODO: Screenshot of the "Open hotfix-142 in a New Window" dialog. Suggested filename: open-in-new-window.png. */}
+
+- Only the worktree's own repository is imported. If its projects depend on
+  projects from other repositories, the dialog names them; use **Open Anyway**,
+  or create worktrees in those repositories too, or use Switch to Worktree.
+- A worktree open in another window shows a small window on its icon. Opening
+  it again tells you it's already open.
+- When you remove a worktree, **Also delete its workspace folder** removes the
+  workspace Open in New Window created.
+
+## The worktree switcher
+
+Press **Alt+Shift+Q, W**, or click the worktree in the status bar, to open the
+switcher: every repository in the workspace with its worktrees. Type to filter
+by worktree, branch, or repository name.
+
+- **Enter** switches to the selected worktree in this window.
+- **Ctrl+Enter** opens it in a new window.
+- The last row, **New Worktree…**, creates one.
+
+## Double-click and Enter
+
+By default, double-clicking a worktree (or pressing Enter) asks whether to
+switch or open a new window, with **Remember my choice**. To change it later,
+open **Window > Preferences > Version Control (Team) > Git > Worktrees** and
+pick **Ask**, **Switch to Worktree**, or **Open in New Window** under
+**Double-click or Enter on a worktree**.
+
+## Where am I?
+
+- **Window title:** `acme-app · hotfix-142` when a window is on a linked
+  worktree.
+- **Status bar:** the worktree's name. Hover for every repository in the
+  window and its worktree.
+- **Worktree colors:** see [Worktree Colors](./worktree-colors.md).

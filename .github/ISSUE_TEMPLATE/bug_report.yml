@@ -8,6 +8,7 @@ body:
       options:
         - Inline Diff for Eclipse
         - ChangeReview
+        - Worktrees for Eclipse
     validations:
       required: true
   - type: dropdown
@@ -19,6 +20,9 @@ body:
         - Inline Compare
         - Time Machine
         - Agent Review (ChangeReview)
+        - "Worktrees: create, remove, or manage"
+        - "Worktrees: Switch to Worktree or Open in New Window"
+        - "Worktrees: EGit commands on a worktree"
         - Preferences
         - Installation / update
         - Other
@@ -35,7 +39,7 @@ body:
     id: versions
     attributes:
       label: Versions
-      description: Eclipse, Inline Diff, and ChangeReview versions, and your operating system.
+      description: Eclipse and plug-in versions, and your operating system. For Worktrees for Eclipse, also EGit and git (`git --version`).
       placeholder: "Eclipse 2025-09, Inline Diff 1.0.0, ChangeReview 1.0 EA-2, Windows 11"
     validations:
       required: true

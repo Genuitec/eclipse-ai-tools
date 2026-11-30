@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Placeholder product icon: the plug-in's grey fork (a line splitting into two 45° arrows) on a rounded tile. -->
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#2b2f36"/>
+  <g fill="none" stroke="#c8ccd2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 64 H56"/>
+    <path d="M56 64 L92 28"/>
+    <path d="M56 64 L92 100"/>
+    <path d="M72 28 H92 V48"/>
+    <path d="M72 100 H92 V80"/>
+  </g>
+</svg>

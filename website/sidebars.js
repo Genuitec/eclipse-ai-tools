@@ -34,6 +34,21 @@ const sidebars = {
     { type: 'doc', label: 'Changelog', id: 'changereview/changelog' },
     { type: 'doc', label: 'End User License Agreement', id: 'changereview/eula' },
   ],
+  worktreesSidebar: [
+    header('Getting Started'),
+    { type: 'doc', label: 'Overview', id: 'worktrees/overview' },
+    { type: 'doc', label: 'Installation', id: 'worktrees/installation' },
+    header('Features'),
+    { type: 'doc', label: 'Worktrees in Git Repositories', id: 'worktrees/git-repositories' },
+    { type: 'doc', label: 'New Worktree', id: 'worktrees/new-worktree' },
+    { type: 'doc', label: 'Open and Switch', id: 'worktrees/open-and-switch' },
+    { type: 'doc', label: 'Worktree Colors', id: 'worktrees/worktree-colors' },
+    { type: 'doc', label: 'EGit and Worktrees', id: 'worktrees/egit-and-worktrees' },
+    header('Resources'),
+    { type: 'doc', label: 'Getting Help', id: 'worktrees/getting-help' },
+    { type: 'doc', label: 'Changelog', id: 'worktrees/changelog' },
+    { type: 'doc', label: 'End User License Agreement', id: 'worktrees/eula' },
+  ],
 };
 
 export default sidebars;
