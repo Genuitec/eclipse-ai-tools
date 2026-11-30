@@ -38,6 +38,7 @@ const sidebars = {
     header('Getting Started'),
     { type: 'doc', label: 'Overview', id: 'worktrees/overview' },
     { type: 'doc', label: 'Installation', id: 'worktrees/installation' },
+    { type: 'doc', label: 'Best Practices', id: 'worktrees/best-practices' },
     header('Features'),
     { type: 'doc', label: 'Worktrees in Git Repositories', id: 'worktrees/git-repositories' },
     { type: 'doc', label: 'New Worktree', id: 'worktrees/new-worktree' },

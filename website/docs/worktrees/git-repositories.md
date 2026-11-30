@@ -1,14 +1,16 @@
 # Worktrees in Git Repositories
 
-Worktrees live in EGit's **Git Repositories** view, next to the branches,
-tags, and working tree you already use. Each repository has a **Worktrees**
-node, open by default when the repository has linked worktrees.
+Worktrees live in the **Git Repositories** view, next to the branches, tags,
+and working tree you already use. Each repository has a **Worktrees** node,
+open by default when the repository has linked worktrees. To open the view,
+use **Window > Show View > Other > Git > Git Repositories**, or switch to the
+**Git** perspective.
 
 <img src={require('@site/static/img/worktrees/worktree-rows.png').default} alt={"Worktrees node with the main worktree, a bold worktree with the check, one with \">\" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one"} width="233" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Reading a worktree row
 
-Each row follows EGit's own label style:
+Each row shows the worktree's name and branch, the way the view shows a repository:
 
 ```
 > hotfix-142 [hotfix/142 ↑2 ↓1]
@@ -40,31 +42,26 @@ Choose **New Worktree…** from the Worktrees node, a repository, a worktree, or
 a branch or tag, or click **New Worktree** on the view's toolbar. See
 [New Worktree](./new-worktree.md).
 
-## EGit's commands on a worktree
+## Working with a worktree's branch
 
-A worktree's row has the same menu as EGit's repository node, but for that
-worktree: **Switch To**, **Commit…**, **Stashes**, **Push**, **Fetch**,
-**Pull**, **Merge…**, **Rebase…**, **Reset…**, **Rename Branch…**,
-**Clean…**, and more, in EGit's order. They're EGit's own commands, with
-EGit's dialogs, results, and saved logins. On the main worktree's row they do
-exactly what the repository node does.
+Right-click a worktree to work with its branch without opening it first:
+commit, pull, push, fetch, merge, rebase, reset, stash, or switch to another
+branch. These are the Git commands you already use on a repository; on a
+worktree's row they apply to that worktree.
 
-<img src={require('@site/static/img/worktrees/worktree-row-menu.png').default} alt={"Linked worktree row's full context menu, with EGit's commands (Switch To, Commit, Pull, Merge) and the worktree actions"} width="300" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/worktree-row-menu.png').default} alt={"A worktree's full context menu: Switch to Worktree and Open in New Window, the Git commands for its branch, and the worktree actions"} width="300" style={{maxWidth: '100%', height: 'auto'}} />
 
-- **Projects** works for the worktree open in this window.
-- If your EGit version is newer than this release supports, commands that
-  depend on it are disabled and their tooltip says why. See
-  [EGit and Worktrees](./egit-and-worktrees.md).
+- Select a worktree, and the **Git Staging** and **History** views show that
+  worktree, as they do for a repository.
 - If the worktree is open in another Eclipse window, commands that change its
   files ask first.
-- Worktrees for Eclipse never force-pushes.
-
-Selecting a worktree row also points EGit's **Git Staging** and **History**
-views at that worktree, as selecting a repository does.
+- A branch can be checked out in only one worktree at a time. If you try to
+  switch to, delete, or rename a branch that another worktree has checked out,
+  Eclipse tells you which worktree has it.
 
 ## Managing worktrees
 
-These commands are on a worktree's context menu, after EGit's commands. You
+These commands are on a worktree's context menu. You
 can't remove, move, or lock the main worktree, and you can't remove a
 worktree that's open in this window or in another Eclipse window.
 
@@ -87,7 +84,7 @@ files, and commits that aren't on any other branch.
 
 ### Move
 
-**Move…** (F2 in the Git Worktrees view) moves the worktree to a new folder,
+**Move…** moves the worktree to a new folder,
 with its files, uncommitted changes, and branch. The new folder must not exist
 yet; missing parent folders are created. Use this rather than moving the folder
 yourself, so git keeps track of the worktree.
@@ -108,11 +105,12 @@ A locked worktree has a padlock on its icon.
 
 ### Clean
 
-**Clean…** is EGit's Clean, for this worktree: it deletes files git doesn't
-track (and, if you choose, ignored files) from the worktree's folder, after
-showing you the list. It doesn't change your branch or committed files.
+**Clean…** deletes files git doesn't track (and, if you choose, ignored
+files) from the worktree's folder, after showing you the list. It doesn't
+change your branch or committed files. Use it to clear out build leftovers or
+scratch files.
 
-<img src={require('@site/static/img/worktrees/clean-dialog.png').default} alt={"EGit's Clean dialog for a worktree, listing untracked files to delete"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/clean-dialog.png').default} alt={"The Clean dialog for a worktree, listing untracked files to delete"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
 
 ### Prune
 
