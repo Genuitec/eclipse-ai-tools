@@ -61,8 +61,8 @@ Worktrees for Eclipse brings the same rules to EGit's commands:
 
 Worktrees for Eclipse is tested with each EGit release it supports. If you
 install an EGit version this release doesn't recognize yet, the worktree
-features that depend on it are disabled and say "Not available with this EGit
-version. Update Worktrees for Eclipse." Open **Help > Check for Updates** to
+features that depend on it are disabled and say "Not available with this
+version of Eclipse's Git support. Update Worktrees for Eclipse." Open **Help > Check for Updates** to
 get a release that supports it.
 
 ## Known limitations
