@@ -2,13 +2,16 @@ blank_issues_enabled: false
 contact_links:
   - name: Ask a question
     url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/q-a
-    about: Questions about Inline Diff or ChangeReview go to Discussions.
+    about: Questions about Inline Diff, ChangeReview, or Worktrees for Eclipse go to Discussions.
   - name: Suggest an idea
     url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/ideas
     about: Feature requests and ideas go to Discussions.
   - name: ChangeReview early-access feedback
     url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/changereview-early-access
     about: Feedback and questions on ChangeReview's early-access releases.
+  - name: Worktrees for Eclipse early-access feedback
+    url: https://github.com/Genuitec/eclipse-ai-tools/discussions/categories/worktrees-early-access
+    about: Feedback and questions on Worktrees for Eclipse's early-access releases.
   - name: Documentation
     url: https://genuitec.github.io/eclipse-ai-tools/
-    about: Inline Diff and ChangeReview documentation.
+    about: Inline Diff, ChangeReview, and Worktrees for Eclipse documentation.

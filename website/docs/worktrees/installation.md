@@ -1,0 +1,56 @@
+# Installation
+
+Install Worktrees for Eclipse, then restart Eclipse.
+
+## Prerequisites
+
+- Eclipse 2025-03 (4.35) or later, or an Eclipse-based product built on it,
+  running on Java 17 or later.
+- **EGit 7.2 or later** (Eclipse's Git integration). It's included in most
+  Eclipse packages; if it's missing, it's installed with Worktrees for Eclipse.
+- **Git 2.36 or later** (the git command line). Worktrees for Eclipse finds it
+  on your `PATH` or in the usual install locations. Without it, worktrees are
+  read-only: you can see them but not create or change them.
+- Windows 11 or 10, macOS, or Linux.
+
+Optional: **m2e** for Maven projects and **Buildship** for Gradle projects, so
+their projects are imported correctly when you open or switch to a worktree.
+
+## Install
+
+{/* TODO: Confirm how early access is distributed (Eclipse Marketplace listing or an update-site URL) and update these steps. The EULA allows Eclipse Marketplace or Genuitec directly. */}
+
+1. Open **Help > Eclipse Marketplace**.
+2. Search for **Worktrees for Eclipse** and click **Install**.
+3. Follow the prompts, review and accept the license, and finish installation.
+4. Restart Eclipse when prompted.
+
+After restarting, open **Window > Preferences > Worktrees for Eclipse** (on
+macOS, **Eclipse > Settings > Worktrees for Eclipse**). Its **Status** line shows
+the git that Worktrees for Eclipse found:
+
+{/* TODO: Screenshot of the Worktrees for Eclipse preference page with "Git: 2.x at …" and the settings links. Suggested filename: worktrees-prefs-hub.png. */}
+
+If it says git wasn't found or is too old, install git (on Windows,
+[Git for Windows](https://git-scm.com/download/win)), or set its path on
+**Version Control (Team) > Git > Worktrees > Git Command Line**.
+
+Then open the **Git Repositories** view (**Window > Show View > Other > Git >
+Git Repositories**) and expand a repository's **Worktrees** node. See
+[New Worktree](./new-worktree.md) to create your first one.
+
+## Updating
+
+Open **Help > Check for Updates**, select an available Worktrees for Eclipse
+update, and follow the prompts. Restart Eclipse to complete the update.
+
+## Uninstalling
+
+Open **Help > About Eclipse IDE > Installation Details**. Select Worktrees for
+Eclipse on the **Installed Software** tab, click **Uninstall**, and follow the
+prompts. Restart Eclipse when prompted.
+
+Your worktrees are ordinary git worktrees: they stay on disk and keep working
+with the git command line and other tools.
+
+Need assistance? See [Getting Help](./getting-help.md).
