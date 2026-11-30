@@ -34,7 +34,7 @@ menus, with nothing new to learn:
 - **Show In** from an editor or Project Explorer takes you to the file's
   worktree.
 
-{/* TODO: Screenshot of Git Repositories with a Worktrees node expanded beside EGit's Branches, Tags, and Working Tree nodes, and Git Staging showing the selected worktree. Suggested filename: static/img/worktrees/egit-integration.png. */}
+![Git Repositories with a Worktrees node expanded beside EGit's Branches, Tags, and Working Tree nodes, and Git Staging showing the selected worktree](/img/worktrees/egit-integration.png)
 
 See [Worktrees in Git Repositories](./git-repositories.md).
 

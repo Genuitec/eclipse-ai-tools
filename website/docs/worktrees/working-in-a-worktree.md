@@ -18,14 +18,14 @@ double-click or Enter can do either.
 the worktree: each project is removed and imported again from the worktree's
 folder. Projects from other repositories stay where they are.
 
-{/* TODO: Screenshot or short GIF of Switch to Worktree: the progress, then the status bar chip and title changing. Suggested filename: static/img/worktrees/switch-to-worktree.png. */}
+![Switch to Worktree: the progress, then the status bar chip and title changing](/img/worktrees/switch-to-worktree.png)
 
 - **Before:** you're asked only about real blockers: editors with unsaved
   changes (**Save All**, **Discard**, or **Cancel**) and launches still running
   from those projects. Uncommitted changes aren't a blocker; they stay in the
   worktree you're leaving.
 
-{/* TODO: Screenshot of the Switch to Worktree dialog: "Before switching to hotfix-142:", the unsaved editors, and Save All, Discard, Cancel. Suggested filename: static/img/worktrees/switch-unsaved-editors.png. */}
+![Switch to Worktree dialog: "Before switching to hotfix-142:", the unsaved editors, and Save All, Discard, Cancel](/img/worktrees/switch-unsaved-editors.png)
 
 - **During:** the progress names each step, and you can cancel until projects
   start being removed. If a switch fails partway, you can return to where you
@@ -39,7 +39,7 @@ Projects in a switched-to worktree are marked with the worktree's name in
 Package Explorer and Project Explorer, for example `‹hotfix-142›`. Turn this
 off under **General > Appearance > Label Decorations**.
 
-{/* TODO: Screenshot of Package Explorer showing a project with the hotfix-142 worktree marker beside EGit's decoration. Suggested filename: static/img/worktrees/project-decorator.png. */}
+![Package Explorer showing a project with the hotfix-142 worktree marker beside EGit's decoration](/img/worktrees/project-decorator.png)
 
 Maven projects are imported with m2e and Gradle projects with Buildship.
 
@@ -53,7 +53,7 @@ The first time, you choose what to copy from this window into the new
 workspace: **Preferences**, **Working sets**, and **Workbench layout**. Later
 opens reuse that workspace as you left it.
 
-{/* TODO: Screenshot of the "Open hotfix-142 in a New Window" dialog. Suggested filename: static/img/worktrees/open-in-new-window.png. */}
+!["Open hotfix-142 in a New Window" dialog](/img/worktrees/open-in-new-window.png)
 
 - Only the worktree's own repository is imported. If its projects depend on
   projects from other repositories, the dialog names them; use **Open Anyway**,
@@ -76,7 +76,7 @@ by worktree, branch, or repository name.
 - **Ctrl+Enter** opens it in a new window.
 - The last row, **New Worktree…**, creates one.
 
-{/* TODO: Screenshot of the worktree switcher popup with the filter field, repositories and their worktrees, and the Enter / Ctrl+Enter hint. Suggested filename: static/img/worktrees/switcher.png. */}
+![Worktree switcher popup with the filter field, repositories and their worktrees, and the Enter / Ctrl+Enter hint](/img/worktrees/switcher.png)
 
 ## Double-click and Enter
 
@@ -86,7 +86,7 @@ open **Window > Preferences > Version Control (Team) > Git > Worktrees** and
 pick **Ask**, **Switch to Worktree**, or **Open in New Window** under
 **Double-click or Enter on a worktree**.
 
-{/* TODO: Screenshot of the Open Worktree dialog: "How do you want to work in hotfix-142?", Switch, Open in New Window, and Remember my choice. Suggested filename: static/img/worktrees/open-worktree-ask.png. */}
+![Open Worktree dialog: "How do you want to work in hotfix-142?", Switch, Open in New Window, and Remember my choice](/img/worktrees/open-worktree-ask.png)
 
 ## Where am I?
 
