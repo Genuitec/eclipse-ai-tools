@@ -23,7 +23,7 @@ half-finished feature stays exactly where you left it.
 switch between, and remove worktrees from the Git Repositories view you
 already use, and always see which worktree a window is on.
 
-![Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window](/img/worktrees/overview-hero.png)
+<img src={require('@site/static/img/worktrees/overview-hero.png').default} alt={"Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
 
 {/* TODO: Confirm 1.0.0 pricing and licensing before publication, and say so here. */}
 
@@ -50,7 +50,7 @@ EGit doesn't yet fully support worktrees on its own. Worktrees for Eclipse
 supplements it, so EGit's commands handle worktrees the way git does. See the
 technical note [EGit and Worktrees](./egit-and-worktrees.md).
 
-![Git Repositories with a repository's Worktrees node expanded, showing the main worktree, two linked worktrees (one bold with the check), and the row's context menu](/img/worktrees/worktrees-node.png)
+<img src={require('@site/static/img/worktrees/worktrees-node.png').default} alt={"Git Repositories with a repository's Worktrees node expanded, showing the main worktree, two linked worktrees (one bold with the check), and the row's context menu"} width="320" style={{maxWidth: '100%', height: 'auto'}} />
 
 [Use worktrees in Git Repositories](./git-repositories.md)
 
@@ -61,7 +61,7 @@ technical note [EGit and Worktrees](./egit-and-worktrees.md).
 - **Open in New Window** opens the worktree in a second Eclipse window, with
   its own workspace, so you can work on both at once.
 
-![Worktree row's context menu with Switch to Worktree and Open in New Window at the top](/img/worktrees/open-actions-menu.png)
+<img src={require('@site/static/img/worktrees/open-actions-menu.png').default} alt={"Worktree row's context menu with Switch to Worktree and Open in New Window at the top"} width="402" style={{maxWidth: '100%', height: 'auto'}} />
 
 [Work in a worktree](./working-in-a-worktree.md)
 
@@ -70,7 +70,7 @@ technical note [EGit and Worktrees](./egit-and-worktrees.md).
 The status bar, the window title, and an optional worktree color show which
 worktree each window is on, so several Eclipse windows never look alike.
 
-![Two Eclipse windows side by side, one on the main worktree and one tinted for a linked worktree](/img/worktrees/overview-two-windows.png)
+<img src={require('@site/static/img/worktrees/overview-two-windows.png').default} alt={"Two Eclipse windows side by side, one on the main worktree and one tinted for a linked worktree"} width="1579" style={{maxWidth: '100%', height: 'auto'}} />
 
 [Worktree colors](./worktree-colors.md)
 

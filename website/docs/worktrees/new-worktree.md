@@ -17,7 +17,7 @@ picked:
 
 {/* TODO: Screenshot of a branch's context menu in Git Repositories with Worktrees > New Worktree. Suggested filename: static/img/worktrees/new-worktree-from-branch.png. */}
 
-![New Worktree dialog creating hotfix/142 from release/4.2, with the location, the Copy local files checkbox, and Create and Open](/img/worktrees/new-worktree.png)
+<img src={require('@site/static/img/worktrees/new-worktree.png').default} alt={"New Worktree dialog creating hotfix/142 from release/4.2, with the location, the Copy local files checkbox, and Create and Open"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Fill it in
 
@@ -34,7 +34,7 @@ picked:
 - **Copy local files**: see below.
 - **Show Git command** shows the exact `git worktree add` command.
 
-![New Worktree dialog with a branch that's already checked out elsewhere, showing the inline error and the link to that worktree](/img/worktrees/branch-already-checked-out.png)
+<img src={require('@site/static/img/worktrees/branch-already-checked-out.png').default} alt={"New Worktree dialog with a branch that's already checked out elsewhere, showing the inline error and the link to that worktree"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
 
 Click **Create and Open** to create the worktree and open it right away (see
 [Working in a worktree](./working-in-a-worktree.md)), or **Create** to only create it. The
@@ -59,7 +59,7 @@ you started from. Only files git doesn't track are copied, and a file the new
 worktree already has is never overwritten (the dialog tells you which were
 left alone).
 
-![Copy local files checkbox reading "Copy local files: 2 listed by .worktreeinclude", with its tooltip](/img/worktrees/copy-local-files.png)
+<img src={require('@site/static/img/worktrees/copy-local-files.png').default} alt={"Copy local files checkbox reading \"Copy local files: 2 listed by .worktreeinclude\", with its tooltip"} width="547" style={{maxWidth: '100%', height: 'auto'}} />
 
 For repositories without a `.worktreeinclude`, list patterns under **Local
 files to copy** in **Window > Preferences > Version Control (Team) > Git >
@@ -71,7 +71,7 @@ Change the default location under **Location of new worktrees** in the same
 preference page. Use `{repo}` for the repository's folder name and `{name}` for
 the worktree's name, for example `../{repo}.worktrees/{name}`.
 
-![Version Control (Team) > Git > Worktrees preference page: New worktrees, Opening worktrees, and Worktree color](/img/worktrees/worktrees-prefs.png)
+<img src={require('@site/static/img/worktrees/worktrees-prefs.png').default} alt={"Version Control (Team) > Git > Worktrees preference page: New worktrees, Opening worktrees, and Worktree color"} width="915" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Signing in for Git LFS and partial clones
 

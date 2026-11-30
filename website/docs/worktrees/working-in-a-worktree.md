@@ -18,14 +18,14 @@ double-click or Enter can do either.
 the worktree: each project is removed and imported again from the worktree's
 folder. Projects from other repositories stay where they are.
 
-![Switch to Worktree: the progress, then the status bar chip and title changing](/img/worktrees/switch-to-worktree.png)
+<img src={require('@site/static/img/worktrees/switch-to-worktree.png').default} alt={"Switch to Worktree: the progress, then the status bar chip and title changing"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
 
 - **Before:** you're asked only about real blockers: editors with unsaved
   changes (**Save All**, **Discard**, or **Cancel**) and launches still running
   from those projects. Uncommitted changes aren't a blocker; they stay in the
   worktree you're leaving.
 
-![Switch to Worktree dialog: "Before switching to hotfix-142:", the unsaved editors, and Save All, Discard, Cancel](/img/worktrees/switch-unsaved-editors.png)
+<img src={require('@site/static/img/worktrees/switch-unsaved-editors.png').default} alt={"Switch to Worktree dialog: \"Before switching to hotfix-142:\", the unsaved editors, and Save All, Discard, Cancel"} width="542" style={{maxWidth: '100%', height: 'auto'}} />
 
 - **During:** the progress names each step, and you can cancel until projects
   start being removed. If a switch fails partway, you can return to where you
@@ -39,7 +39,7 @@ Projects in a switched-to worktree are marked with the worktree's name in
 Package Explorer and Project Explorer, for example `‹hotfix-142›`. Turn this
 off under **General > Appearance > Label Decorations**.
 
-![Package Explorer showing a project with the hotfix-142 worktree marker beside EGit's decoration](/img/worktrees/project-decorator.png)
+<img src={require('@site/static/img/worktrees/project-decorator.png').default} alt={"Package Explorer showing a project with the hotfix-142 worktree marker beside EGit's decoration"} width="727" style={{maxWidth: '100%', height: 'auto'}} />
 
 Maven projects are imported with m2e and Gradle projects with Buildship.
 
@@ -53,13 +53,13 @@ The first time, you choose what to copy from this window into the new
 workspace: **Preferences**, **Working sets**, and **Workbench layout**. Later
 opens reuse that workspace as you left it.
 
-!["Open hotfix-142 in a New Window" dialog](/img/worktrees/open-in-new-window.png)
+<img src={require('@site/static/img/worktrees/open-in-new-window.png').default} alt={"\"Open hotfix-142 in a New Window\" dialog"} width="472" style={{maxWidth: '100%', height: 'auto'}} />
 
 - Only the worktree's own repository is imported. If its projects depend on
   projects from other repositories, the dialog names them; use **Open Anyway**,
   or create worktrees in those repositories too, or use Switch to Worktree.
 
-{/* TODO: Screenshot of the Open in New Window dialog warning about a dependency on a project from another repository, with Open Anyway. Suggested filename: static/img/worktrees/cross-repo-warning.png. */}
+<img src={require('@site/static/img/worktrees/cross-repo-warning.png').default} alt={"Open in New Window dialog warning about a dependency on a project from another repository, with Open Anyway"} width="472" style={{maxWidth: '100%', height: 'auto'}} />
 
 - A worktree open in another window shows a small window on its icon. Opening
   it again tells you it's already open.
@@ -76,7 +76,7 @@ by worktree, branch, or repository name.
 - **Ctrl+Enter** opens it in a new window.
 - The last row, **New Worktree…**, creates one.
 
-![Worktree switcher popup with the filter field, repositories and their worktrees, and the Enter / Ctrl+Enter hint](/img/worktrees/switcher.png)
+<img src={require('@site/static/img/worktrees/switcher.png').default} alt={"Worktree switcher popup with the filter field, repositories and their worktrees, and the Enter / Ctrl+Enter hint"} width="405" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Double-click and Enter
 
@@ -86,12 +86,13 @@ open **Window > Preferences > Version Control (Team) > Git > Worktrees** and
 pick **Ask**, **Switch to Worktree**, or **Open in New Window** under
 **Double-click or Enter on a worktree**.
 
-![Open Worktree dialog: "How do you want to work in hotfix-142?", Switch, Open in New Window, and Remember my choice](/img/worktrees/open-worktree-ask.png)
+<img src={require('@site/static/img/worktrees/open-worktree-ask.png').default} alt={"Open Worktree dialog: \"How do you want to work in hotfix-142?\", Switch, Open in New Window, and Remember my choice"} width="555" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## Where am I?
 
-- **Window title:** `acme-app · hotfix-142` when a window is on a linked
-  worktree.
+- **Window title:** `acme-app · hotfix-142` when all the window's projects
+  are in one linked worktree. If you've named the workspace yourself
+  (**Window > Preferences > General > Workspace**), your name stays.
 - **Status bar:** the worktree's name. Hover for every repository in the
   window and its worktree.
 
