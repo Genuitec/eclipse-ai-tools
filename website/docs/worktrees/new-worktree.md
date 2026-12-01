@@ -10,10 +10,10 @@ picked:
 | Where | Based on |
 |---|---|
 | Git Repositories: a repository's **Worktrees** node, or the toolbar's **New Worktree** button | The main worktree's branch |
-| A worktree's row | That worktree's branch (its commit if it has no branch) |
+| A worktree | That worktree's branch (its commit if it has no branch) |
 | A local or remote branch, or a tag, under **Worktrees** in its context menu | That branch or tag |
 | The **History** view: a commit's context menu | That commit |
-| The worktree switcher (**Alt+Shift+Q, W**): the last row | The main worktree's branch |
+| The worktree switcher (**Alt+Shift+Q, W**): the last entry | The main worktree's branch |
 
 {/* TODO: Screenshot of a branch's context menu in Git Repositories with Worktrees > New Worktree. Suggested filename: static/img/worktrees/new-worktree-from-branch.png. */}
 

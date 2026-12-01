@@ -23,7 +23,7 @@ menus, with nothing new to learn:
 
 - **Git Repositories:** every repository has a **Worktrees** node listing its
   worktrees, with EGit's familiar labels, icons, and decorations.
-- **EGit's own commands on each worktree:** a worktree's row has the same
+- **EGit's own commands on each worktree:** a worktree has the same
   context menu as a repository, so Commit, Pull, Merge, Rebase, Switch To,
   Stashes, and the rest work on that worktree directly, with EGit's dialogs and
   saved logins.
@@ -48,7 +48,7 @@ Worktrees for Eclipse brings the same rules to EGit's commands:
   respect branches checked out in other worktrees, and tell you which worktree
   has the branch.
 - **Repository commands** (Delete Repository, Collect Garbage) protect the
-  repository's linked worktrees. Remove a worktree with **Remove…** on its row;
+  repository's linked worktrees. To remove a worktree, right-click it and choose **Remove…**;
   to clean up the repository, run `git gc` in a terminal.
 - **History:** commits, merges, rebases, and other operations in a worktree
   are recorded in that worktree's history, as git does.

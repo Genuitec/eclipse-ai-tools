@@ -32,8 +32,8 @@ window title.
 ## Choosing a color
 
 Each worktree gets a color automatically, the same in every window and
-session. To pick another, choose **Change Color…** on the worktree's row in
-Git Repositories, or right-click the worktree's name in the status bar. The
+session. To pick another, right-click the worktree in Git Repositories and
+choose **Change Color…**, or right-click the worktree's name in the status bar. The
 choice applies to every window of your Eclipse installation.
 
 <img src={require('@site/static/img/worktrees/change-color.png').default} alt={"Change Color dialog with Automatic and the eight colors"} width="312" style={{maxWidth: '100%', height: 'auto'}} />

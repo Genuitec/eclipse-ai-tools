@@ -74,7 +74,7 @@ by worktree, branch, or repository name.
 
 - **Enter** switches to the selected worktree in this window.
 - **Ctrl+Enter** opens it in a new window.
-- The last row, **New Worktree…**, creates one.
+- The last entry, **New Worktree…**, creates one.
 
 <img src={require('@site/static/img/worktrees/switcher.png').default} alt={"Worktree switcher popup with the filter field, repositories and their worktrees, and the Enter / Ctrl+Enter hint"} width="405" style={{maxWidth: '100%', height: 'auto'}} />
 
