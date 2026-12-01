@@ -61,7 +61,7 @@ Create a worktree from any branch, tag, or commit. Right-click a worktree to
 commit, pull, push, merge, or switch its branch, without opening it first. The
 Git Staging and History views follow the worktree you select.
 
-<img src={require('@site/static/img/worktrees/worktrees-node.png').default} alt={"Git Repositories with a repository's Worktrees node expanded and a worktree's context menu"} width="320" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/worktrees-node-highlights.png').default} alt={"Git Repositories with a repository's Worktrees node expanded and a worktree's context menu"} width="320" style={{maxWidth: '100%', height: 'auto'}} />
 
 [Use worktrees in Git Repositories](./git-repositories.md)
 
@@ -72,7 +72,7 @@ Git Staging and History views follow the worktree you select.
 - **Open in New Window** opens the worktree in a second Eclipse window, with
   its own workspace, so you can work on both at once.
 
-<img src={require('@site/static/img/worktrees/open-actions-menu.png').default} alt={"Worktree context menu with Switch to Worktree and Open in New Window at the top"} width="402" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/open-actions-menu-highlights.png').default} alt={"Worktree context menu with Switch to Worktree and Open in New Window at the top"} width="402" style={{maxWidth: '100%', height: 'auto'}} />
 
 [Work in a worktree](./working-in-a-worktree.md)
 

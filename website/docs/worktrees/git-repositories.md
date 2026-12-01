@@ -6,7 +6,7 @@ open by default when the repository has linked worktrees. To open the view,
 use **Window > Show View > Other > Git > Git Repositories**, or switch to the
 **Git** perspective.
 
-<img src={require('@site/static/img/worktrees/worktree-rows.png').default} alt={"Worktrees node with the main worktree, a bold worktree with the check, one with \">\" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one"} width="233" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/worktree-rows-highlights.png').default} alt={"Worktrees node with the main worktree, a bold worktree with the check, one with \">\" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one"} width="233" style={{maxWidth: '100%', height: 'auto'}} />
 
 ## What a worktree shows
 
@@ -71,7 +71,7 @@ commit, pull, push, fetch, merge, rebase, reset, stash, or switch to another
 branch. These are the Git commands you already use on a repository; on a
 worktree they apply to that worktree.
 
-<img src={require('@site/static/img/worktrees/worktree-row-menu.png').default} alt={"A worktree's full context menu: Switch to Worktree and Open in New Window, the Git commands for its branch, and the worktree actions"} width="300" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/worktree-row-menu-highlights.png').default} alt={"A worktree's full context menu: Switch to Worktree and Open in New Window, the Git commands for its branch, and the worktree actions"} width="300" style={{maxWidth: '100%', height: 'auto'}} />
 
 - Select a worktree, and the **Git Staging** and **History** views show that
   worktree, as they do for a repository.
