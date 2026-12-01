@@ -8,9 +8,9 @@ use **Window > Show View > Other > Git > Git Repositories**, or switch to the
 
 <img src={require('@site/static/img/worktrees/worktree-rows.png').default} alt={"Worktrees node with the main worktree, a bold worktree with the check, one with \">\" (uncommitted changes) and ahead/behind counts, a locked one, and a missing one"} width="233" style={{maxWidth: '100%', height: 'auto'}} />
 
-## Reading a worktree row
+## What a worktree shows
 
-Each row shows the worktree's name and branch, the way the view shows a repository:
+Each worktree shows its name and branch, the way the view shows a repository:
 
 ```
 > hotfix-142 [hotfix/142 ↑2 ↓1]
@@ -29,33 +29,33 @@ Each row shows the worktree's name and branch, the way the view shows a reposito
 - **Dimmed, with *missing***: the worktree's folder is gone (see
   [Missing worktrees](#missing-worktrees)).
 
-The main worktree is always first. Hover over any row for its path, its last
+The main worktree is always first. Hover over a worktree for its path, its last
 commit, and its state.
 
-{/* TODO: Screenshot of a worktree row's tooltip showing its path, uncommitted changes, and last commit. Suggested filename: static/img/worktrees/worktree-tooltip.png. */}
+{/* TODO: Screenshot of a worktree's tooltip showing its path, uncommitted changes, and last commit. Suggested filename: static/img/worktrees/worktree-tooltip.png. */}
 
-![Screenshot needed: a worktree row's tooltip showing its path, uncommitted changes, and last commit](/img/worktrees/todo/worktree-tooltip.svg)
+![Screenshot needed: a worktree's tooltip showing its path, uncommitted changes, and last commit](/img/worktrees/todo/worktree-tooltip.svg)
 
-## Rows stay up to date
+## Always up to date
 
 You don't need to refresh to see work done outside Eclipse, for example by a
-coding agent or in a terminal. A worktree's row keeps up on its own:
+coding agent or in a terminal. Each worktree keeps up on its own:
 
-| Done outside Eclipse | The row shows it |
+| Done outside Eclipse | Git Repositories shows it |
 |---|---|
 | A worktree added, removed, moved, locked, or switched to another branch | The list changes within a second or two |
 | A commit, `git add`, reset, merge, rebase, or stash | `>` and ↑/↓ within a second or two |
 | A fetch, push, or pull | ↑/↓ within a second or two |
 | Files edited without any git command | `>` within about 10 seconds |
 
-Rows are kept up to date only while they're shown (the Worktrees node is
+Worktrees are kept up to date only while they're shown (the Worktrees node is
 expanded) and an Eclipse window is active, so nothing runs in the background
-while you're in another application. When you come back to Eclipse, the rows
+while you're in another application. When you come back to Eclipse, they
 catch up at once.
 
 In a very large worktree, where checking for changes is slow, Eclipse checks
-less often, and the row's tooltip says so, for example *Changes checked every
-minute*. If a row ever looks out of date, select it and press **F5** to
+less often, and the worktree's tooltip says so, for example *Changes checked every
+minute*. If a worktree ever looks out of date, select it and press **F5** to
 refresh.
 
 ## New worktrees
@@ -69,7 +69,7 @@ a branch or tag, or click **New Worktree** on the view's toolbar. See
 Right-click a worktree to work with its branch without opening it first:
 commit, pull, push, fetch, merge, rebase, reset, stash, or switch to another
 branch. These are the Git commands you already use on a repository; on a
-worktree's row they apply to that worktree.
+worktree they apply to that worktree.
 
 <img src={require('@site/static/img/worktrees/worktree-row-menu.png').default} alt={"A worktree's full context menu: Switch to Worktree and Open in New Window, the Git commands for its branch, and the worktree actions"} width="300" style={{maxWidth: '100%', height: 'auto'}} />
 
@@ -173,7 +173,7 @@ connected, reads **missing**: `wt-x [feature-x] missing`. Use **Prune…** to
 clear missing worktrees from git's list. A locked worktree stays (git won't
 prune it) and returns to normal when its folder comes back.
 
-<img src={require('@site/static/img/worktrees/missing-and-prune.png').default} alt={"Missing worktree row (dimmed, \"missing\"), a locked missing one, and the Prune Worktrees confirmation"} width="786" style={{maxWidth: '100%', height: 'auto'}} />
+<img src={require('@site/static/img/worktrees/missing-and-prune.png').default} alt={"Missing worktree (dimmed, \"missing\"), a locked missing one, and the Prune Worktrees confirmation"} width="786" style={{maxWidth: '100%', height: 'auto'}} />
 
 If a worktree whose projects are open in Eclipse is removed outside Eclipse, a
 notification offers to remove those projects from the workspace. Nothing is
@@ -185,6 +185,6 @@ If git is missing or older than 2.36, the Worktrees node says so, and offers
 **Install Git** and **Set Path…**. You can still see worktrees, but not create
 or change them.
 
-{/* TODO: Screenshot of the Worktrees node's hint row "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu. Suggested filename: static/img/worktrees/no-git.png. */}
+{/* TODO: Screenshot of the Worktrees node's hint "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu. Suggested filename: static/img/worktrees/no-git.png. */}
 
-![Screenshot needed: the Worktrees node's hint row "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu](/img/worktrees/todo/no-git.svg)
+![Screenshot needed: the Worktrees node's hint "Git command line not found. Worktrees are read-only." with Install Git and Set Path on its context menu](/img/worktrees/todo/no-git.svg)

@@ -13,7 +13,7 @@ and remove the worktree when the branch is merged.
 | **Working on two lines at once**, such as a release branch and main | Give each its own worktree and [open it in a new window](./working-in-a-worktree.md#open-in-new-window), so both stay open side by side. |
 | **Comparing behavior** between two versions | Run each from its own worktree at the same time, each in [its own window](./working-in-a-worktree.md#open-in-new-window). |
 | **An experiment or risky refactoring** | Do it in a worktree. If it doesn't work out, [remove the worktree](./git-repositories.md#remove) and its branch; nothing else changes. |
-| **Letting a coding agent work on a task** | Give the agent its own worktree, [follow its progress](./git-repositories.md#rows-stay-up-to-date) on the worktree's row while it works, then review its branch with [Compare with Main Worktree](./git-repositories.md#compare-with-main-worktree). |
+| **Letting a coding agent work on a task** | Give the agent its own worktree, [follow its progress](./git-repositories.md#always-up-to-date) in Git Repositories while it works, then review its branch with [Compare with Main Worktree](./git-repositories.md#compare-with-main-worktree). |
 
 A worktree isn't worth it for a quick change on the branch you're already on,
 or when you have no uncommitted work and just need another branch for a
@@ -23,7 +23,7 @@ minute: switching branches is fine then.
 
 - **Name the worktree after its branch.** [New Worktree](./new-worktree.md#fill-it-in)
   suggests this (`feature/login` becomes `feature-login`), and it makes the
-  [Git Repositories view](./git-repositories.md#reading-a-worktree-row), the
+  [Git Repositories view](./git-repositories.md#what-a-worktree-shows), the
   status bar, and the [window title](./working-in-a-worktree.md#where-am-i)
   easy to read.
 - **Keep them together, next to the repository.** The default location,

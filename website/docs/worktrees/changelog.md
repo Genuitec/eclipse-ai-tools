@@ -8,10 +8,10 @@ First release.
 
 - **Worktrees in Git Repositories:** a Worktrees node under each repository.
   Commit, pull, push, merge, rebase, stash, or switch branch right from a
-  worktree's row.
-- **Rows stay up to date:** commits, staging, edits, fetch, and push made
-  outside Eclipse, such as by a coding agent, show on a worktree's row without
-  a refresh.
+  worktree.
+- **Always up to date:** commits, staging, edits, fetch, and push made
+  outside Eclipse, such as by a coding agent, show on the worktree without a
+  refresh.
 - **New Worktree:** from a branch, tag, commit, or remote branch, with local
   files copied from `.worktreeinclude`.
 - **Switch to Worktree:** move this window's projects into a worktree, with
