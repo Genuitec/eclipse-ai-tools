@@ -36,6 +36,28 @@ commit, and its state.
 
 ![Screenshot needed: a worktree row's tooltip showing its path, uncommitted changes, and last commit](/img/worktrees/todo/worktree-tooltip.svg)
 
+## Rows stay up to date
+
+You don't need to refresh to see work done outside Eclipse, for example by a
+coding agent or in a terminal. A worktree's row keeps up on its own:
+
+| Done outside Eclipse | The row shows it |
+|---|---|
+| A worktree added, removed, moved, locked, or switched to another branch | The list changes within a second or two |
+| A commit, `git add`, reset, merge, rebase, or stash | `>` and ↑/↓ within a second or two |
+| A fetch, push, or pull | ↑/↓ within a second or two |
+| Files edited without any git command | `>` within about 10 seconds |
+
+Rows are kept up to date only while they're shown (the Worktrees node is
+expanded) and an Eclipse window is active, so nothing runs in the background
+while you're in another application. When you come back to Eclipse, the rows
+catch up at once.
+
+In a very large worktree, where checking for changes is slow, Eclipse checks
+less often, and the row's tooltip says so, for example *Changes checked every
+minute*. If a row ever looks out of date, select it and press **F5** to
+refresh.
+
 ## New worktrees
 
 Choose **New Worktree…** from the Worktrees node, a repository, a worktree, or
