@@ -89,7 +89,11 @@ worktree each window is on, so several Eclipse windows never look alike.
 
 Worktrees are also the natural way to let a coding agent work on a task
 without touching your own working copy: give it a worktree, and review its
-branch when it's done. **Compare with Main Worktree** shows everything a
+branch when it's done. While it works, its worktree's row in Git Repositories
+[shows its progress](./git-repositories.md#rows-stay-up-to-date) without a
+refresh: `>` appears as soon as it edits files and clears when it has
+committed everything.
+**Compare with Main Worktree** shows everything a
 worktree's branch changed, and with [Inline Diff for Eclipse](/inline-diff/)
 installed you can read that comparison inline.
 
