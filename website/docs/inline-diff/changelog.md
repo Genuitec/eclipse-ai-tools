@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.0.1
+
+*December 2026*
+
+{/* TODO: Set the release date. */}
+
+A maintenance release: fixes for Live Review and Undo, a smaller navigator,
+and help links that lead to these docs.
+
+### Fixes
+
+- **Undo restores the baseline exactly:** Undo and Undo All now put back
+  replaced blank lines and a last line with no final newline, and keep the
+  file's line endings. If a change can't be undone, the file and the change
+  are left as they were instead of the change silently disappearing.
+- **Undo against Last Saved no longer saves the file:** when Undo brings the
+  editor back to the last-saved text, the editor is marked clean instead of
+  being saved again.
+- **File encodings:** Live Review reads the Git HEAD, last-saved, and history
+  baselines in the file's own encoding, so files that are not UTF-8 no longer
+  show every line with a non-ASCII character as changed.
+- **One file in two editors:** change highlights no longer drift out of place
+  when the same file is open in two editors.
+- **Several windows:** closing an editor in any workbench window now ends its
+  review, so reviews no longer linger after their editor is gone.
+- **Steadier refresh:** Live Review computes diffs as cancellable background
+  jobs and applies only the newest one, so an older diff can no longer paint
+  over a newer one while you type.
+
+### Improvements
+
+- **Compact navigator:** the floating navigator is shorter and lighter, and the
+  per-change popups take less room.
+- **Help links:** help and feedback links in Inline Diff now open these docs and
+  the [Community Forum](https://github.com/Genuitec/eclipse-ai-tools/discussions).
+- Inline Diff is now covered by automated tests run on every change, against
+  Eclipse 2025-03, the latest Eclipse release, and the next milestone.
+
 ## 1.0.0
 
 *November 2026*
