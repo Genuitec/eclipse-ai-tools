@@ -1,6 +1,6 @@
 # Installation
 
-Install Inline Diff from Eclipse Marketplace, then restart Eclipse.
+Install Inline Diff from [Eclipse Marketplace](https://marketplace.eclipse.org/content/inline-diff-eclipse), then restart Eclipse.
 
 ## Prerequisites
 

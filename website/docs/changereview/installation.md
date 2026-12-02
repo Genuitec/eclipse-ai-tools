@@ -1,6 +1,6 @@
 # Installation
 
-Install ChangeReview from Eclipse Marketplace, then restart Eclipse.
+Install ChangeReview from [Eclipse Marketplace](https://marketplace.eclipse.org/content/changereview-eclipse-early-access), then restart Eclipse.
 [Inline Diff for Eclipse](/inline-diff/) is installed with it.
 
 ## Prerequisites
@@ -43,7 +43,7 @@ What happens to Inline Diff depends on how it was installed:
 - **Installed on its own first:** Inline Diff stays installed when you uninstall
   ChangeReview.
 
-If Inline Diff was removed and you still want it, reinstall it from Eclipse
-Marketplace.
+If Inline Diff was removed and you still want it, reinstall it from
+[Eclipse Marketplace](https://marketplace.eclipse.org/content/inline-diff-eclipse).
 
 Need assistance? See [Getting Help](/inline-diff/getting-help).
