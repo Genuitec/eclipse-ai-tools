@@ -6,37 +6,26 @@
 
 {/* TODO: Set the release date. */}
 
-A maintenance release: fixes for Live Review and Undo, a smaller navigator,
-and help links that lead to these docs.
+A quality update with fixes for Live Review, Undo, and the Compare editor, and a
+more compact navigator.
 
-### Fixes
-
-- **Undo restores the baseline exactly:** Undo and Undo All now put back
-  replaced blank lines and a last line with no final newline, and keep the
-  file's line endings. If a change can't be undone, the file and the change
-  are left as they were instead of the change silently disappearing.
-- **Undo against Last Saved no longer saves the file:** when Undo brings the
-  editor back to the last-saved text, the editor is marked clean instead of
-  being saved again.
-- **File encodings:** Live Review reads the Git HEAD, last-saved, and history
-  baselines in the file's own encoding, so files that are not UTF-8 no longer
-  show every line with a non-ASCII character as changed.
-- **One file in two editors:** change highlights no longer drift out of place
-  when the same file is open in two editors.
-- **Several windows:** closing an editor in any workbench window now ends its
-  review, so reviews no longer linger after their editor is gone.
-- **Steadier refresh:** Live Review computes diffs as cancellable background
-  jobs and applies only the newest one, so an older diff can no longer paint
-  over a newer one while you type.
-
-### Improvements
-
-- **Compact navigator:** the floating navigator is shorter and lighter, and the
-  per-change popups take less room.
-- **Help links:** help and feedback links in Inline Diff now open these docs and
-  the [Community Forum](https://github.com/Genuitec/eclipse-ai-tools/discussions).
-- Inline Diff is now covered by automated tests run on every change, against
-  Eclipse 2025-03, the latest Eclipse release, and the next milestone.
+- **More reliable Undo:** Undo puts back exactly the text you had, and undoing
+  to the last-saved version no longer saves the file again.
+- **Files in any encoding:** Live Review compares files that aren't UTF-8
+  correctly, instead of marking lines with accented or other non-ASCII
+  characters as changed.
+- **Accurate highlights:** changes stay in place when a file is open in two
+  editors or in more than one window, and while you type.
+- **Inline Compare:** the Compare editor no longer opens with the first change
+  selected, and shows the right version for files whose names contain "Index".
+- **Compact navigator:** the navigator and the per-change popups are shorter and
+  lighter.
+- **DevStyle:** Eclipse no longer asks to restart at startup when DevStyle is
+  installed.
+- **Signed install:** every Inline Diff bundle is signed, so installing no
+  longer warns about unsigned content.
+- Help links open this documentation and the
+  [Community Forum](https://github.com/Genuitec/eclipse-ai-tools/discussions).
 
 ## 1.0.0
 

@@ -36,6 +36,11 @@ All Inline Diff settings are linked from **Window > Preferences > Inline Diff**
 Open **Help > Check for Updates**, select an available Inline Diff update,
 and follow the prompts. Restart Eclipse to complete the update.
 
+The latest version is **1.0.1**; see the [Changelog](../changelog.md) for
+what's new. To see which version you have, open **Help > About Eclipse IDE >
+Installation Details** and find Inline Diff for Eclipse on the **Installed
+Software** tab.
+
 ## Uninstalling
 
 Open **Help > About Eclipse IDE > Installation Details**. Select Inline Diff
