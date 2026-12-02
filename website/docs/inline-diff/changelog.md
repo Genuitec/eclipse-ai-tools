@@ -2,7 +2,7 @@
 
 ## 1.0.1
 
-*Dec 3, 2026*
+*January 2027*
 
 A quality update with fixes for Live Review, Undo, and the Compare editor, and a
 more compact navigator.
