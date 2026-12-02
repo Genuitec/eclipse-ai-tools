@@ -2,9 +2,7 @@
 
 ## 1.0.1
 
-*December 2026*
-
-{/* TODO: Set the release date. */}
+*Dec 3, 2026*
 
 A quality update with fixes for Live Review, Undo, and the Compare editor, and a
 more compact navigator.
@@ -20,10 +18,6 @@ more compact navigator.
   selected, and shows the right version for files whose names contain "Index".
 - **Compact navigator:** the navigator and the per-change popups are shorter and
   lighter.
-- **DevStyle:** Eclipse no longer asks to restart at startup when DevStyle is
-  installed.
-- **Signed install:** every Inline Diff bundle is signed, so installing no
-  longer warns about unsigned content.
 - Help links open this documentation and the
   [Community Forum](https://github.com/Genuitec/eclipse-ai-tools/discussions).
 
