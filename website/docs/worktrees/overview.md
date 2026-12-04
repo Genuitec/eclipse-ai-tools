@@ -16,7 +16,7 @@ import WorktreesIcon from '@site/static/img/worktrees.svg';
   </div>
 </div>
 
-You’re halfway through a feature when a production bug comes in. 
+You're halfway through a feature when a production bug comes in. 
 With a traditional branch switch, you may need to stash your changes, 
 switch branches, wait for a rebuild, then switch back and restore your workspace. 
 A Git worktree gives the bug fix its own working directory on a separate branch, 
@@ -24,8 +24,8 @@ while your feature stays in its original folder.
 
 **Worktrees for Eclipse** brings Git worktrees into Eclipse, right in the Git
 views you already use. Create a worktree in a couple of clicks, switch to it or
-open it in its own window. Your opened editors, views and preferences are preserved 
-and restored when switching between worktrees. 
+open it in its own window. Each worktree's editors are restored when you switch
+back to it.
 
 <img src={require('@site/static/img/worktrees/overview-hero.png').default} alt={"Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
 
@@ -37,14 +37,13 @@ and restored when switching between worktrees.
 
 A Git worktree is an additional working folder linked to the same local repository. 
 Each worktree has its own files and checkout, usually on a different branch, while 
-sharing the repository’s history. The folder you cloned is the main worktree; 
-additional folders are linked worktrees. You don’t need to clone the repository 
+sharing the repository's history. You don't need to clone the repository 
 or transfer commits between worktrees. A commit is available in the shared repository 
 right away. The folder you cloned is the
 **main worktree**; the others are **linked worktrees**.
 
 Git has supported worktrees for years. Worktrees for Eclipse brings them into your 
-IDE and preserves each worktree’s editors and workspace state:
+IDE and restores each worktree's editors when you return to it:
 
 - **No more stashing.** Uncommitted changes stay in their worktree, ready for you 
   to return to.
@@ -52,9 +51,9 @@ IDE and preserves each worktree’s editors and workspace state:
   and can keep its own build output, depending on your project setup.
 - **Work on several branches at once.** Keep a release branch and `main` open side by
   side, run both, and compare their behavior.
-- **Safe places to experiment.** Try a refactoring or review a colleague’s branch 
+- **Safe places to experiment.** Try a refactoring or review a colleague's branch 
   without changing the files in your current worktree. Remove the extra worktree 
-  when you’re done.
+  when you're done.
 
 See [Best Practices](./best-practices.md) for when and how to use them.
 
@@ -80,9 +79,12 @@ Git Staging and History views follow the worktree you select.
 
 [Work in a worktree](./working-in-a-worktree.md)
 
-## Know which worktree you’re working in
+## Know which worktree you're working in
 
-The status bar and window title show the active worktree. For an extra visual cue, assign it a color that appears across the Eclipse workbench, making windows for different worktrees easier to distinguish at a glance.
+The status bar and window title show the active worktree. For an extra visual
+cue, each linked worktree gets its own color in the status bar, under the
+toolbar, and on the taskbar, so windows for different worktrees are easy to
+tell apart at a glance.
 
 <img src={require('@site/static/img/worktrees/overview-two-windows.png').default} alt={"Two Eclipse windows side by side, one on the main worktree and one tinted for a linked worktree"} width="1579" style={{maxWidth: '100%', height: 'auto'}} />
 
@@ -96,7 +98,7 @@ copy stays separate.
 While it works, its worktree in Git Repositories [shows its progress](./git-repositories.md#always-up-to-date) 
 without a refresh. The `>` indicator appears as soon as it edits files and clears when it has committed everything.
 
-Choose **Compare with Main Worktree** to see everything the worktree’s branch changed. 
+Choose **Compare with Main Worktree** to see everything the worktree's branch changed. 
 With [Inline Diff for Eclipse](/inline-diff/) installed, you can review that comparison inline.
 
 ## Feedback and support
