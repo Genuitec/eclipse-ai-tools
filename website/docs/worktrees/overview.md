@@ -11,8 +11,6 @@ import WorktreesIcon from '@site/static/img/worktrees.svg';
   <WorktreesIcon role="img" aria-label="Worktrees for Eclipse product icon" width="128" height="128" style={{flexShrink: 0}} />
   <div style={{display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '14px'}}>
     <h1 style={{margin: 0}}>Worktrees for Eclipse</h1>
-    {/* Remove the stamp when 1.0.0 is released (Dec 2, 2026). */}
-    <span className="coming-soon-stamp" title="Worktrees for Eclipse 1.0.0 releases on Eclipse Marketplace on Dec 2, 2026.">Coming Soon</span>
   </div>
 </div>
 
