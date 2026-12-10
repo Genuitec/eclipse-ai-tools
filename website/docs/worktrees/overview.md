@@ -25,7 +25,13 @@ views you already use. Create a worktree in a couple of clicks, switch to it or
 open it in its own window. Your opened editors, views and preferences are preserved 
 and restored when switching between worktrees. 
 
-<img src={require('@site/static/img/worktrees/overview-hero.png').default} alt={"Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
+<iframe
+  src="https://www.youtube-nocookie.com/embed/J39Y4ZluDjE"
+  title="Worktrees for Eclipse in action"
+  style={{width: '100%', aspectRatio: '16 / 9', border: 0}}
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowFullScreen
+/>
 
 {/* TODO: Confirm 1.0.0 pricing and licensing before publication, and say so here. */}
 
