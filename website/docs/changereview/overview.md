@@ -16,6 +16,14 @@ Review GitHub Copilot's changes before you keep them. When Copilot's agent edits
 your files, ChangeReview shows each change inline in the editor so you can keep
 it or undo it, and records every agent version in Time Machine.
 
+<iframe
+  src="https://www.youtube-nocookie.com/embed/93zy472DC_g"
+  title="ChangeReview for Eclipse introduction"
+  style={{width: '100%', aspectRatio: '16 / 9', border: 0}}
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowFullScreen
+/>
+
 ChangeReview builds on the free [Inline Diff for Eclipse](/inline-diff/), which
 is installed with it.
 
