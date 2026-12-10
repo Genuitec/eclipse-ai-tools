@@ -24,6 +24,14 @@ Inline Diff is free and works with recent Eclipse releases.
 
 [Install Inline Diff](./install/installation.md)
 
+<iframe
+  src="https://www.youtube-nocookie.com/embed/VelUujYmaVg"
+  title="Inline Diff for Eclipse in action"
+  style={{width: '100%', aspectRatio: '16 / 9', border: 0}}
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowFullScreen
+/>
+
 ## Why inline?
 
 A side-by-side comparison asks you to read two columns at once, matching lines
