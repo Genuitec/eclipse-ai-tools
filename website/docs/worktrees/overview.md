@@ -27,7 +27,7 @@ and restored when switching between worktrees.
 
 <img src={require('@site/static/img/worktrees/overview-hero.png').default} alt={"Eclipse with Git Repositories showing a repository's Worktrees node, an editor, and the status bar chip on a tinted window"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
 
-{/* TODO: Confirm 1.0.0 pricing and licensing before publication, and say so here. */}
+{/* TODO: Confirm 1.1.0 pricing and licensing before publication, and say so here. */}
 
 [Install Worktrees for Eclipse](./installation.md)
 
