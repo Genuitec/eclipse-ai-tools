@@ -22,8 +22,6 @@ opening a comparison at all.
 
 Inline Diff is free and works with recent Eclipse releases.
 
-[Install Inline Diff](./install/installation.md)
-
 <iframe
   src="https://www.youtube-nocookie.com/embed/VelUujYmaVg"
   title="Inline Diff for Eclipse in action"
