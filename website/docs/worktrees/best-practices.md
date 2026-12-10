@@ -9,7 +9,7 @@ and remove the worktree when the branch is merged.
 | Situation | What to do |
 |---|---|
 | **An urgent fix comes in** while you're mid-feature | [Create a worktree](./new-worktree.md) from the release branch (for example `hotfix-142` from `release/4.2`), and [switch to it](./working-in-a-worktree.md#switch-to-worktree). Your feature's changes and editors wait for you in the main worktree. |
-| **Reviewing a colleague's branch or pull request** | [Create a worktree](./new-worktree.md#open-the-dialog) from their remote branch, run it, read it, then [remove it](./git-repositories.md#remove). Your own branch is never touched. |
+| **Reviewing a colleague's branch or pull request** | [Create a worktree](./new-worktree.md#open-the-dialog) from their remote branch, or [from the pull request](./new-worktree.md#from-a-pull-request) by its number or link, run it, read it, then [remove it](./git-repositories.md#remove). Your own branch is never touched. |
 | **Working on two lines at once**, such as a release branch and main | Give each its own worktree and [open it in a new window](./working-in-a-worktree.md#open-in-new-window), so both stay open side by side. |
 | **Comparing behavior** between two versions | Run each from its own worktree at the same time, each in [its own window](./working-in-a-worktree.md#open-in-new-window). |
 | **An experiment or risky refactoring** | Do it in a worktree. If it doesn't work out, [remove the worktree](./git-repositories.md#remove) and its branch; nothing else changes. |
@@ -65,8 +65,9 @@ you come back. Only unsaved editors need saving first, and
 - Each worktree has its own build output, so switching back is fast, but the
   **first build in a new worktree** takes as long as a fresh checkout.
 - Maven and Gradle projects are imported automatically when you
-  [switch to](./working-in-a-worktree.md#switch-to-worktree) or
-  [open](./working-in-a-worktree.md#open-in-new-window) a worktree. If you
+  [open](./working-in-a-worktree.md#open-in-new-window) a worktree, and
+  imported again from the worktree when you
+  [switch to](./working-in-a-worktree.md#switch-to-worktree) it. If you
   don't have Maven or Gradle support installed yet, see the
   [prerequisites](./installation.md#prerequisites).
 - Worktrees share the repository's history, so they don't copy it: a new

@@ -14,9 +14,31 @@ double-click or Enter can do either.
 
 ## Switch to Worktree
 
-**Switch to Worktree** moves this window's projects for that repository into
-the worktree: each project is removed and imported again from the worktree's
-folder. Projects from other repositories stay where they are.
+**Switch to Worktree** moves this workspace's projects for that repository
+into the worktree, much as switching branches does in Eclipse. Projects from
+other repositories stay where they are.
+
+Each repository is always on one worktree: the one its open projects come
+from, or, with none open, the one you last switched to (the main worktree at
+first). That worktree is **bold** with a check in Git Repositories, and the
+status bar, window title, [color](./worktree-colors.md), Git Staging, and
+History show it. You can switch to any other worktree of the repository.
+
+- **Projects the worktree has** are moved to its folder. Maven and Gradle
+  projects are imported again with m2e or Buildship.
+- **Projects the worktree doesn't have** are closed, and reopen when you
+  switch back. If you turned off **Track each branch's imported projects and
+  restore on checkout** under **Window > Preferences > Version Control (Team) > Git > Projects**,
+  they're removed instead, as on a branch switch.
+- **Projects new on the worktree's branch** aren't imported. The notification
+  lists them, with **Import Projects…**.
+- **Nothing imported yet?** The switch puts the repository on the worktree,
+  and the notification offers **Import Projects…**.
+- **Projects open from two worktrees** of the same repository are all moved to
+  the one you switch to.
+
+When you switch back to a worktree, Eclipse reopens the projects you had open
+there. A project you closed yourself stays closed.
 
 <img src={require('@site/static/img/worktrees/switch-to-worktree.png').default} alt={"Switch to Worktree: the progress, then the status bar chip and title changing"} width="1043" style={{maxWidth: '100%', height: 'auto'}} />
 
@@ -27,11 +49,11 @@ folder. Projects from other repositories stay where they are.
 
 <img src={require('@site/static/img/worktrees/switch-unsaved-editors.png').default} alt={"Switch to Worktree dialog: \"Before switching to hotfix-142:\", the unsaved editors, and Save All, Discard, Cancel"} width="542" style={{maxWidth: '100%', height: 'auto'}} />
 
-- **During:** the progress names each step, and you can cancel until projects
-  start being removed. If a switch fails partway, you can return to where you
-  were.
+- **During:** the progress names each step, such as "Re-importing 12 Maven
+  projects from hotfix-142", and you can cancel until projects start being
+  changed. If a switch fails partway, you can return to where you were.
 - **After:** Eclipse restores the editors you had open in that worktree, and
-  your selection. Breakpoints and working sets are kept. The window title,
+  your selection. Breakpoints, bookmarks, and working sets are kept. The window title,
   status bar, and [color](./worktree-colors.md) change, and a notification says
   which worktree you're on.
 
@@ -40,8 +62,6 @@ Package Explorer and Project Explorer, for example `‹hotfix-142›`. Turn this
 off under **General > Appearance > Label Decorations**.
 
 <img src={require('@site/static/img/worktrees/project-decorator.png').default} alt={"Package Explorer showing a project with the hotfix-142 worktree marker beside its Git decoration"} width="727" style={{maxWidth: '100%', height: 'auto'}} />
-
-Maven projects are imported with m2e and Gradle projects with Buildship.
 
 ## Open in New Window
 
@@ -90,8 +110,8 @@ pick **Ask**, **Switch to Worktree**, or **Open in New Window** under
 
 ## Where am I?
 
-- **Window title:** `acme-app · hotfix-142` when all the window's projects
-  are in one linked worktree. If you've named the workspace yourself
+- **Window title:** `acme-app · hotfix-142` when the window is on a linked
+  worktree. If you've named the workspace yourself
   (**Window > Preferences > General > Workspace**), your name stays.
 - **Status bar:** the worktree's name. Hover for every repository in the
   window and its worktree.

@@ -11,8 +11,6 @@ import WorktreesIcon from '@site/static/img/worktrees.svg';
   <WorktreesIcon role="img" aria-label="Worktrees for Eclipse product icon" width="128" height="128" style={{flexShrink: 0}} />
   <div style={{display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '14px'}}>
     <h1 style={{margin: 0}}>Worktrees for Eclipse</h1>
-    {/* Remove the stamp when 1.0.0 is released (Dec 10, 2026). */}
-    <span className="coming-soon-stamp" title="Worktrees for Eclipse 1.0.0 releases on Eclipse Marketplace on Dec 10, 2026.">Coming Soon</span>
   </div>
 </div>
 
@@ -53,7 +51,7 @@ IDE and preserves each worktree’s editors and workspace state:
 - **Work on several branches at once.** Keep a release branch and `main` open side by
   side, run both, and compare their behavior.
 - **Safe places to experiment.** Try a refactoring or review a colleague’s branch 
-  without changing the files in your current worktree. Remove the extra worktree 
+  or pull request without changing the files in your current worktree. Remove the extra worktree 
   when you’re done.
 
 See [Best Practices](./best-practices.md) for when and how to use them.
@@ -61,7 +59,8 @@ See [Best Practices](./best-practices.md) for when and how to use them.
 ## Right where you already work with Git
 
 Every repository in the **Git Repositories** view has a **Worktrees** node.
-Create a worktree from any branch, tag, or commit. Right-click a worktree to
+Create a worktree from any branch, tag, or commit, or from a pull request by
+its number or link. Right-click a worktree to
 commit, pull, push, merge, or switch its branch, without opening it first. The
 Git Staging and History views follow the worktree you select.
 
@@ -72,7 +71,8 @@ Git Staging and History views follow the worktree you select.
 ## Two ways to work in a worktree
 
 - **Switch to Worktree** moves this window's projects into the worktree, in
-  place. Eclipse restores your editors for each worktree when you return.
+  place, the way switching branches in Eclipse does. Eclipse restores your
+  projects and editors for each worktree when you return.
 - **Open in New Window** opens the worktree in a second Eclipse window, with
   its own workspace, so you can work on both at once.
 
