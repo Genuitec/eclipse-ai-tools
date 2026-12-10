@@ -23,7 +23,10 @@ Each worktree shows its name and branch, the way the view shows a repository:
 - **↑ and ↓**: commits ahead of and behind the branch's upstream, shown only
   when they differ.
 - **`>`**: the worktree has uncommitted changes. Hover to see how many.
-- **Bold, with a check on the icon**: the worktree open in this window.
+- **Bold, with a check on the icon**: the worktree this workspace is on, the
+  one its projects come from (see
+  [Switch to Worktree](./working-in-a-worktree.md#switch-to-worktree)). Each
+  repository has one, even with no projects imported.
 - **A small window on the icon**: open in another Eclipse window.
 - **A padlock**: locked.
 - **Dimmed, with *missing***: the worktree's folder is gone (see
@@ -64,6 +67,10 @@ Choose **New Worktree…** from the Worktrees node, a repository, a worktree, or
 a branch or tag, or click **New Worktree** on the view's toolbar. See
 [New Worktree](./new-worktree.md).
 
+To review a pull request in its own worktree, choose **New Worktree from Pull
+Request…** on the Worktrees node or a repository's Worktrees submenu. See
+[From a pull request](./new-worktree.md#from-a-pull-request).
+
 ## Working with a worktree's branch
 
 Right-click a worktree to work with its branch without opening it first:
@@ -85,7 +92,9 @@ worktree they apply to that worktree.
 
 These commands are on a worktree's context menu. You
 can't remove, move, or lock the main worktree, and you can't remove a
-worktree that's open in this window or in another Eclipse window.
+worktree whose projects are open in this window or in another Eclipse window.
+You can remove the worktree this workspace is on when none of its projects are
+open; the repository then goes back to the main worktree.
 
 ### Remove
 

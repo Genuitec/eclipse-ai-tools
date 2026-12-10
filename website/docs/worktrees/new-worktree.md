@@ -1,6 +1,7 @@
 # New Worktree
 
-Create a worktree for a new or existing branch, a tag, or a commit.
+Create a worktree for a new or existing branch, a tag, a commit, or a pull
+request.
 
 ## Open the dialog
 
@@ -74,6 +75,44 @@ preference page. Use `{repo}` for the repository's folder name and `{name}` for
 the worktree's name, for example `../{repo}.worktrees/{name}`.
 
 <img src={require('@site/static/img/worktrees/worktrees-prefs.png').default} alt={"Version Control (Team) > Git > Worktrees preference page: New worktrees, Opening worktrees, and Worktree color"} width="915" style={{maxWidth: '100%', height: 'auto'}} />
+
+## From a pull request
+
+To review a colleague's pull request without touching your own work, create a
+worktree for it. Choose **New Worktree from Pull Request…** from a repository's
+**Worktrees** submenu or from its **Worktrees** node in Git Repositories.
+
+1. Enter the pull request's number (`123` or `#123`) or paste its link. If you
+   copied a link or number before opening the dialog, it's already filled in.
+   If the repository has more than one matching remote, pick the remote.
+2. Click **OK**. The pull request is fetched with the login Eclipse saved for
+   that remote. Nothing in your worktrees changes yet.
+3. **New Worktree** opens, based on the pull request's commit (for example
+   `PR #123 (a3f9c1e)`), with a branch and name filled in. Click **Create and
+   Open** or **Create**.
+
+The branch depends on where the pull request comes from:
+
+- **From a branch of the same repository** (the usual case in a team): the
+  worktree is on that branch, for example `feature/login` tracking
+  `origin/feature/login`, so Pull and Push work as for any branch.
+- **From a fork:** the worktree is on a new branch `pr-<number>` whose upstream
+  is the pull request. **Pull** brings in commits pushed to the pull request
+  later. You can't push to it; the worktree's tooltip says *from a fork:
+  read-only*.
+
+If a worktree already has the pull request's `pr-<number>` branch, you're asked whether to
+**Open Existing Worktree** or **Create Anyway** (with a branch such as
+`pr-123-2`).
+
+This works with GitHub pull requests, GitLab merge requests (the dialog says
+*merge request* and accepts `!123`), and Gitea. For GitHub Enterprise, a
+self-managed GitLab, or your own Gitea server, add the server under
+**Window > Preferences > Version Control (Team) > Git > Servers** first. The
+command isn't shown for repositories whose remotes aren't on one of these
+hosts.
+
+{/* TODO: Screenshot of the Pull Request dialog with a pull request link pasted in. Suggested filename: static/img/worktrees/new-worktree-from-pull-request.png. */}
 
 ## Signing in for Git LFS and partial clones
 

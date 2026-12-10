@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.1.0
+
+*Dec 10, 2026*
+
+- **New Worktree from Pull Request:** review a pull request in its own
+  worktree in one step. Enter its number or paste its link (it's filled in
+  when you've copied one), and New Worktree opens ready to create. Works with
+  GitHub, GitLab merge requests, and Gitea, including self-hosted servers. A
+  pull request from the same repository gets its own branch, so Pull and Push
+  work as usual; one from a fork gets a `pr-<number>` branch that Pull keeps
+  up to date. See [New Worktree](./new-worktree.md#from-a-pull-request).
+- **Switch to Worktree works like Eclipse's branch switch:**
+  - Each repository is always on one worktree, even with no projects
+    imported. That worktree is bold, and the status bar, window title, colors,
+    Git Staging, and History show it.
+  - Switch to Worktree works with nothing imported, and with projects open
+    from two worktrees of the same repository.
+  - Projects the new worktree doesn't have are closed, not removed, and
+    reopen when you switch back. Projects new on its branch are listed in the
+    notification, with **Import Projects…**, instead of being imported.
+    Projects you closed stay closed.
+  - Bookmarks are kept when Maven or Gradle projects are imported again.
+  - You can remove the worktree you're on when none of its projects are open.
+  See [Switch to Worktree](./working-in-a-worktree.md#switch-to-worktree).
+
 ## 1.0.0
 
 *Dec 2, 2026*
