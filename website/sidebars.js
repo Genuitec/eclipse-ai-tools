@@ -12,6 +12,7 @@ const sidebars = {
   inlineDiffSidebar: [
     header('Getting Started'),
     { type: 'doc', label: 'Overview', id: 'inline-diff/overview' },
+    { type: 'doc', label: "What's New", id: 'inline-diff/whats-new' },
     { type: 'doc', label: 'Installation', id: 'inline-diff/install/installation' },
     header('Features'),
     { type: 'doc', label: 'Live Review', id: 'inline-diff/live-review' },

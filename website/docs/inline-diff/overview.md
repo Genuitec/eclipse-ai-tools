@@ -30,6 +30,9 @@ Inline Diff is free and works with recent Eclipse releases.
   allowFullScreen
 />
 
+New in 1.1.0: Changes only, diff color intensity, and more.
+[See what's new](./whats-new.md).
+
 ## Why inline?
 
 A side-by-side comparison asks you to read two columns at once, matching lines
@@ -41,8 +44,9 @@ simply faster. When you do want two panes, side by side is one click away.
 ## Live Review
 
 See uncommitted changes directly in any text editor. Step through them, hide
-the ones you've checked, filter out whitespace-only edits, dim everything but
-the change you're on, and undo individual changes.
+the unchanged lines to see only what changed, hide the changes you've checked,
+filter out whitespace-only edits, dim everything but the change you're on, and
+undo individual changes.
 
 ![Live Review in Eclipse showing inline additions, deletions, and the floating change navigator.](/img/live-review.png)
 

@@ -36,10 +36,51 @@ The **Undo** button beside the current change restores that change to the
 baseline's text; the rest of your edits stay as they are. **Undo All** on the
 navigator does the same for every visible change.
 
+**Undo** moves with its change when you scroll. In a change taller than the
+editor, it stays at the top of the editor while you read through the change,
+so you can undo it without scrolling back to where it starts.
+
+{/* TODO: screenshot: Undo pinned to the top of a large change, scrolled part way through it. */}
+
 ## Focusing on what matters
 
 Large diffs are easier to read when you can set changes aside or bring one
 forward.
+
+### Show changes only
+
+Turn on **Changes only** to hide the unchanged lines and keep only the changes,
+with a few lines of context around each one. Use any of these:
+
+- Click the **Changes only** toggle on the navigator, beside **¶**.
+- Press **Ctrl+Alt+.** (**Cmd+Alt+.** on macOS).
+- Choose **Show Changes Only** from the Inline Diff menu.
+
+![Live Review with Changes only on: the changes with three lines of context, and bars such as "15 unchanged lines" in place of the hidden lines.](/img/changes-only-editor.png)
+
+Each stretch of hidden lines becomes a bar that says how many lines it hides,
+such as **⋯ 53 unchanged lines ⋯**. The more lines a bar hides, the taller it
+is, so large unchanged regions stand out at a glance. To see hidden lines:
+
+- Click the expand icon at the bar's left to show 10 more lines at each end of
+  the stretch. Point at the icon to see this as a tip.
+- **Shift+click** the icon, or double-click the bar, to show every line it hides.
+- Right-click the bar and choose **Expand Unchanged Lines** to show them all.
+
+The text you are reading stays where it is on screen when lines open or close.
+Click the toggle again to show every line.
+
+Changes only works in Eclipse's text editors whether or not their folding is
+turned on, and leaves your folding settings as they are. In the rare editor
+that can't hide lines, the toggle is disabled and its tip says why. It only changes
+the view: your file is unchanged. When the last change goes away (for example,
+after **Undo All**), every line shows again.
+
+Changes only is off by default, and Inline Diff remembers your last choice for
+the next editor you review. To change the default or the number of context
+lines (0, 3, 5, or 10; 3 by default), see [Preferences](#preferences).
+[Inline Compare](./inline-compare.md#changes-only) and
+[Time Machine](./time-machine.md#changes-only) offer Changes only too.
 
 ### Hide a change
 
@@ -83,6 +124,7 @@ It also has:
 
 - **Undo All**, while there are changes and the file is editable.
 - **¶**, the whitespace-only filter.
+- The **Changes only** toggle, which hides the unchanged lines.
 - **N hidden**, shown while changes are hidden; click to show them all.
 - **⋮**, which opens the Inline Diff menu. Right-clicking the navigator opens it too.
 
@@ -97,6 +139,8 @@ status bar item, or from **Edit > Inline Diff**. It has:
 - The baselines (below).
 - **Show Change Markers (+/-)**, which shows or hides the +/- markers in the left margin.
 - **Dim Changes Not in Focus**.
+- **Show Changes Only**.
+- **Diff Colors**, a submenu with **Subtle**, **Standard**, and **Strong**.
 - **Preferences...**, **Online Documentation**, and **Getting Help**.
 
 ![The Inline Diff menu opened from the navigator, showing Hide Changes, the baselines, Show Change Markers, Dim Changes Not in Focus, Preferences, and help links.](/img/review-ctx-menu.png)
@@ -122,15 +166,33 @@ Inline Diff settings.
 
 {/* TODO: Replace with a screenshot from the new build (fixes "a files history" to "a file's history"). */}
 
-![Live Review preferences showing the default baseline, word highlighting, focus dimming, whitespace-only filtering, change markers, navigation, and automatic refresh settings.](/img/live-review-prefs.png)
+![Live Review preferences showing the default baseline, word highlighting, focus dimming, diff color intensity, whitespace-only filtering, Changes only and its context lines, change markers, navigation, and automatic refresh settings.](/img/live-review-prefs.png)
 
 Use this page to choose the default baseline and adjust:
 
 - Word highlighting within replaced lines.
 - Dimming changes other than the one in focus.
+- **Diff color intensity** (see below).
 - Hiding whitespace-only changes by default.
+- **Show changes only (collapse unchanged lines) when an editor enters diff
+  mode**, and the **Lines of context kept around changes in Changes only**
+  (0, 3, 5, or 10).
 - Change markers in the editor's left margin.
 - Automatic navigation to the next change after **Undo**.
 - Automatic refresh after editing, and the refresh delay in milliseconds.
 
 Use the **Annotations** link on this page to configure change colors and decorations.
+
+### Diff color intensity
+
+Choose how strongly changes are colored: **Subtle**, **Standard** (the
+default), or **Strong**. Each has its own colors for light and dark themes.
+Set it from the **Diff Colors** submenu in any Inline Diff menu (the
+navigator's **⋮**, the **Changes** status bar item, **Edit > Inline Diff**,
+or the Compare Editor's **Inline Diff** button menu), or with **Diff color
+intensity** on this page. Every open review repaints right away: editors,
+Compare, and Time Machine.
+
+![The same change drawn with the Subtle, Standard, and Strong diff colors.](/img/diff-colors.png)
+
+{/* TODO: screenshot: the Diff Colors submenu open in the navigator's ⋮ menu. */}

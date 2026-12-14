@@ -22,6 +22,17 @@ Added lines appear in green, and deleted lines appear as red gaps, just as in
 Live Review and Inline Compare. The viewer's navigator has the same **⋮** menu.
 The [focus tools](./live-review.md#focusing-on-what-matters) from Live Review work here too.
 
+## Changes only
+
+By default, Time Machine shows each version with **Changes only** on: the unchanged lines
+are hidden behind bars, such as **⋯ 53 unchanged lines ⋯**, so you see what
+changed in that version at a glance. Expand a bar as in
+[Live Review](./live-review.md#show-changes-only), or click the **Changes
+only** toggle on the navigator to show every line. Time Machine remembers your
+choice. Selecting another version hides its unchanged lines afresh.
+
+![The Time Machine viewer with Changes only on: a version's changes with their context, and bars in place of the unchanged lines.](/img/changes-only-timeline.png)
+
 {/* TODO: Verify the comparison direction (selected version against what?) and describe it in one sentence. */}
 
 ## Configuration
